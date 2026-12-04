@@ -1,0 +1,179 @@
+experiment,metric,value,target,tolerance,passed
+exp_4,tau = sum Fbar_i(0),1.5,1.5,1e-12,True
+exp_4,JE admissible: tau <= n-1 = 2,,,,True
+exp_4,mutual exclusivity inadmissible: tau > 1,,,,True
+exp_4,lam=0.333: weights sum to one,1.0,1.0,1e-12,True
+exp_4,lam=0.333: P(X_i>0) = 2 face + axis,0.5,0.5,1e-12,True
+exp_4,lam=0.333: axis mass = Fbar(0)(1-2 lam),0.16666666666666669,0.16666666666666669,1e-12,True
+exp_4,lam=0.333: capacity lam <= 1/2 and origin mass >= 0,,,,True
+exp_4,lam=0.350: weights sum to one,0.9999999999999999,1.0,1e-12,True
+exp_4,lam=0.350: P(X_i>0) = 2 face + axis,0.5,0.5,1e-12,True
+exp_4,lam=0.350: axis mass = Fbar(0)(1-2 lam),0.15000000000000002,0.15000000000000002,1e-12,True
+exp_4,lam=0.350: capacity lam <= 1/2 and origin mass >= 0,,,,True
+exp_4,lam=0.400: weights sum to one,1.0,1.0,1e-12,True
+exp_4,lam=0.400: P(X_i>0) = 2 face + axis,0.5,0.5,1e-12,True
+exp_4,lam=0.400: axis mass = Fbar(0)(1-2 lam),0.09999999999999998,0.09999999999999998,1e-12,True
+exp_4,lam=0.400: capacity lam <= 1/2 and origin mass >= 0,,,,True
+exp_4,lam=0.450: weights sum to one,1.0,1.0,1e-12,True
+exp_4,lam=0.450: P(X_i>0) = 2 face + axis,0.5,0.5,1e-12,True
+exp_4,lam=0.450: axis mass = Fbar(0)(1-2 lam),0.04999999999999999,0.04999999999999999,1e-12,True
+exp_4,lam=0.450: capacity lam <= 1/2 and origin mass >= 0,,,,True
+exp_4,lam=0.500: weights sum to one,1.0,1.0,1e-12,True
+exp_4,lam=0.500: P(X_i>0) = 2 face + axis,0.5,0.5,1e-12,True
+exp_4,lam=0.500: axis mass = Fbar(0)(1-2 lam),0.0,0.0,1e-12,True
+exp_4,lam=0.500: capacity lam <= 1/2 and origin mass >= 0,,,,True
+exp_4,origin mass at lam=1/3,0.0,0.0,1e-12,True
+exp_4,axis mass at lam=1/2,0.0,0.0,1e-12,True
+exp_4,"weights inadmissible outside [1/3, 1/2]",,,,True
+exp_4,lam=0.333: closed-form CDF at 0 equals origin mass,0.0,0.0,1e-12,True
+exp_4,lam=0.500: closed-form CDF at 0 equals origin mass,0.25,0.25,1e-12,True
+exp_4,lam=0.333: correlations (moments) equal paper formulas,5.551115123125783e-17,0.0,1e-12,True
+exp_4,lam=0.350: correlations (moments) equal paper formulas,5.551115123125783e-17,0.0,1e-12,True
+exp_4,lam=0.400: correlations (moments) equal paper formulas,4.85722573273506e-17,0.0,1e-12,True
+exp_4,lam=0.450: correlations (moments) equal paper formulas,5.551115123125783e-17,0.0,1e-12,True
+exp_4,lam=0.500: correlations (moments) equal paper formulas,5.551115123125783e-17,0.0,1e-12,True
+exp_4,corr 12 at lam=0.333 (exact),-0.2,-0.2,1e-12,True
+exp_4,corr 13 at lam=0.333 (exact),-0.0666666666666667,-0.06666666666666667,1e-12,True
+exp_4,corr 23 at lam=0.333 (exact),-0.33333333333333337,-0.3333333333333333,1e-12,True
+exp_4,corr 12 at lam=0.500 (exact),0.0,0.0,1e-12,True
+exp_4,corr 13 at lam=0.500 (exact),0.2,0.2,1e-12,True
+exp_4,corr 23 at lam=0.500 (exact),-0.2,-0.2,1e-12,True
+exp_4,lam=0.333: sampled pattern matches positivity pattern,,,,True
+exp_4,lam=0.333: P(all three positive) = 0,,,,True
+exp_4,lam=0.333: frequency of pattern index 0,0.0,0.0,1e-12,True
+exp_4,lam=0.333: frequency of pattern index 1,0.1696,0.16666666666666669,0.0066666666676666675,True
+exp_4,lam=0.333: frequency of pattern index 2,0.16806,0.16666666666666669,0.0066666666676666675,True
+exp_4,lam=0.333: frequency of pattern index 3,0.16328,0.16666666666666669,0.0066666666676666675,True
+exp_4,lam=0.333: frequency of pattern index 4,0.16686,0.16666666666666666,0.0066666666676666675,True
+exp_4,lam=0.333: frequency of pattern index 5,0.16518,0.16666666666666666,0.0066666666676666675,True
+exp_4,lam=0.333: frequency of pattern index 6,0.16702,0.16666666666666666,0.0066666666676666675,True
+exp_4,"lam=0.333: min KS p-value (marginals, X_i | X_i>0, X_i | pattern; Bonferroni level 6.67e-04)",0.010418398229549548,,,True
+exp_4,lam=0.333: E X_1,0.2515475985968134,0.25,0.00579684014836514,True
+exp_4,lam=0.333: Var X_1,0.10501048658030615,0.10416666666666667,0.0021843070982089786,True
+exp_4,lam=0.333: E X_2,0.24923704486907317,0.25,0.005745962571000011,True
+exp_4,lam=0.333: Var X_2,0.10317526833541578,0.10416666666666667,0.00216582546973821,True
+exp_4,lam=0.333: E X_3,0.24826729901988434,0.25,0.0057777835094626195,True
+exp_4,lam=0.333: Var X_3,0.10432119463193183,0.10416666666666667,0.0022046280282650922,True
+exp_4,lam=0.333: E[X1X2],0.041861634205283306,0.041666666666666664,0.0023148847864461093,True
+exp_4,lam=0.333: Pearson corr 12,-0.20014967346502638,-0.2,0.016621079192499413,True
+exp_4,lam=0.333: E[X1X3],0.05510562536359468,0.05555555555555555,0.0031110545751824445,True
+exp_4,lam=0.333: Pearson corr 13,-0.07018008258236307,-0.0666666666666667,0.020903579664697552,True
+exp_4,lam=0.333: E[X2X3],0.027867231588293722,0.027777777777777776,0.0012380524322120297,True
+exp_4,lam=0.333: Pearson corr 23,-0.32781951584459346,-0.33333333333333337,0.010700985880796226,True
+exp_4,"lam=0.333: corr(X1,X2) on face {1,2} (independence)",-0.016995903668175657,0.0,0.04379241236285747,True
+exp_4,"lam=0.333: max |X1 - X3| on face {1,3}",0.0,0.0,0.0,True
+exp_4,"lam=0.333: max |X2 + X3 - 1| on face {2,3}",0.0,0.0,1e-12,True
+exp_4,lam=0.333: max |empirical CDF - closed form| in s.e. units (60 points),2.2897322176275785,0.0,4.5,True
+exp_4,lam=0.350: sampled pattern matches positivity pattern,,,,True
+exp_4,lam=0.350: P(all three positive) = 0,,,,True
+exp_4,lam=0.350: frequency of pattern index 0,0.02568,0.02499999999999991,0.0027928480097537834,True
+exp_4,lam=0.350: frequency of pattern index 1,0.15044,0.15000000000000002,0.006387487770068525,True
+exp_4,lam=0.350: frequency of pattern index 2,0.15078,0.15000000000000002,0.006387487770068525,True
+exp_4,lam=0.350: frequency of pattern index 3,0.14878,0.15000000000000002,0.006387487770068525,True
+exp_4,lam=0.350: frequency of pattern index 4,0.1758,0.175,0.006797058188186571,True
+exp_4,lam=0.350: frequency of pattern index 5,0.17286,0.175,0.006797058188186571,True
+exp_4,lam=0.350: frequency of pattern index 6,0.17566,0.175,0.006797058188186571,True
+exp_4,"lam=0.350: min KS p-value (marginals, X_i | X_i>0, X_i | pattern; Bonferroni level 6.67e-04)",0.042573846895680334,,,True
+exp_4,lam=0.350: E X_1,0.24841558901827943,0.25,0.005767101900900658,True
+exp_4,lam=0.350: Var X_1,0.10393582604803742,0.10416666666666667,0.002202510271882791,True
+exp_4,lam=0.350: E X_2,0.25056931310374475,0.25,0.005774742712149278,True
+exp_4,lam=0.350: Var X_2,0.10421141684850375,0.10416666666666667,0.002179686530267028,True
+exp_4,lam=0.350: E X_3,0.24769397406861285,0.25,0.005752783097982306,True
+exp_4,lam=0.350: Var X_3,0.10342035428884658,0.10416666666666667,0.002192706840217018,True
+exp_4,lam=0.350: E[X1X2],0.043203059009078094,0.04375,0.0023407839802263575,True
+exp_4,lam=0.350: Pearson corr 12,-0.1829693338360859,-0.18000000000000008,0.016745800423859557,True
+exp_4,lam=0.350: E[X1X3],0.056740655599304544,0.05833333333333333,0.0031305173393818566,True
+exp_4,lam=0.350: Pearson corr 13,-0.0462045901827787,-0.040000000000000036,0.021024429841006283,True
+exp_4,lam=0.350: E[X2X3],0.02925035736989868,0.029166666666666664,0.0012645705911820536,True
+exp_4,lam=0.350: Pearson corr 23,-0.31608254895947624,-0.32,0.010844993844657086,True
+exp_4,"lam=0.350: corr(X1,X2) on face {1,2} (independence)",-0.01211605775697707,0.0,0.04266439129313938,True
+exp_4,"lam=0.350: max |X1 - X3| on face {1,3}",0.0,0.0,0.0,True
+exp_4,"lam=0.350: max |X2 + X3 - 1| on face {2,3}",0.0,0.0,1e-12,True
+exp_4,lam=0.350: max |empirical CDF - closed form| in s.e. units (60 points),1.843873566050503,0.0,4.5,True
+exp_4,lam=0.400: sampled pattern matches positivity pattern,,,,True
+exp_4,lam=0.400: P(all three positive) = 0,,,,True
+exp_4,lam=0.400: frequency of pattern index 0,0.09858,0.10000000000000009,0.005366563146999498,True
+exp_4,lam=0.400: frequency of pattern index 1,0.09932,0.09999999999999998,0.0053665631469994955,True
+exp_4,lam=0.400: frequency of pattern index 2,0.10162,0.09999999999999998,0.0053665631469994955,True
+exp_4,lam=0.400: frequency of pattern index 3,0.09926,0.09999999999999998,0.0053665631469994955,True
+exp_4,lam=0.400: frequency of pattern index 4,0.20266,0.2,0.007155417528999329,True
+exp_4,lam=0.400: frequency of pattern index 5,0.19934,0.2,0.007155417528999329,True
+exp_4,lam=0.400: frequency of pattern index 6,0.19922,0.2,0.007155417528999329,True
+exp_4,"lam=0.400: min KS p-value (marginals, X_i | X_i>0, X_i | pattern; Bonferroni level 6.67e-04)",0.023577616319238007,,,True
+exp_4,lam=0.400: E X_1,0.2521679727883312,0.25,0.005802494608547002,True
+exp_4,lam=0.400: Var X_1,0.1052154490069282,0.10416666666666667,0.0021799686281118416,True
+exp_4,lam=0.400: E X_2,0.25228128997162885,0.25,0.0057869871809942105,True
+exp_4,lam=0.400: Var X_2,0.10465381447809788,0.10416666666666667,0.002173957901996736,True
+exp_4,lam=0.400: E X_3,0.2503092025696397,0.25,0.005793263008590889,True
+exp_4,lam=0.400: Var X_3,0.1048809258959611,0.10416666666666667,0.002192970843221801,True
+exp_4,lam=0.400: E[X1X2],0.05098366170041479,0.05,0.0025425845819222075,True
+exp_4,lam=0.400: Pearson corr 12,-0.12039538132443223,-0.11999999999999993,0.017374186144007334,True
+exp_4,lam=0.400: E[X1X3],0.06770053242183818,0.06666666666666667,0.00340822908895034,True
+exp_4,lam=0.400: Pearson corr 13,0.043604503391206854,0.040000000000000036,0.021375718849561232,True
+exp_4,lam=0.400: E[X2X3],0.03311608133385845,0.03333333333333333,0.0013297651759522603,True
+exp_4,lam=0.400: Pearson corr 23,-0.286656663898334,-0.27999999999999997,0.011209828591431796,True
+exp_4,"lam=0.400: corr(X1,X2) on face {1,2} (independence)",-0.0024013968927440303,0.0,0.03973662428022544,True
+exp_4,"lam=0.400: max |X1 - X3| on face {1,3}",0.0,0.0,0.0,True
+exp_4,"lam=0.400: max |X2 + X3 - 1| on face {2,3}",0.0,0.0,1e-12,True
+exp_4,lam=0.400: max |empirical CDF - closed form| in s.e. units (60 points),2.9395630957505436,0.0,4.5,True
+exp_4,lam=0.450: sampled pattern matches positivity pattern,,,,True
+exp_4,lam=0.450: P(all three positive) = 0,,,,True
+exp_4,lam=0.450: frequency of pattern index 0,0.17502,0.17500000000000004,0.006797058188186573,True
+exp_4,lam=0.450: frequency of pattern index 1,0.05118,0.04999999999999999,0.003898717738923585,True
+exp_4,lam=0.450: frequency of pattern index 2,0.04984,0.04999999999999999,0.003898717738923585,True
+exp_4,lam=0.450: frequency of pattern index 3,0.04998,0.04999999999999999,0.003898717738923585,True
+exp_4,lam=0.450: frequency of pattern index 4,0.22512,0.225,0.00746993975979324,True
+exp_4,lam=0.450: frequency of pattern index 5,0.22214,0.225,0.00746993975979324,True
+exp_4,lam=0.450: frequency of pattern index 6,0.22672,0.225,0.00746993975979324,True
+exp_4,"lam=0.450: min KS p-value (marginals, X_i | X_i>0, X_i | pattern; Bonferroni level 6.67e-04)",0.08897746616858171,,,True
+exp_4,lam=0.450: E X_1,0.24798797384160606,0.25,0.005747431270478944,True
+exp_4,lam=0.450: Var X_1,0.10322801940274752,0.10416666666666667,0.002192165434801213,True
+exp_4,lam=0.450: E X_2,0.25078633857819566,0.25,0.005778738470718842,True
+exp_4,lam=0.450: Var X_2,0.10435568222801855,0.10416666666666667,0.002178778360749909,True
+exp_4,lam=0.450: E X_3,0.2499105156898044,0.25,0.005778840357892377,True
+exp_4,lam=0.450: Var X_3,0.10435936213126781,0.10416666666666667,0.002194909623278157,True
+exp_4,lam=0.450: E[X1X2],0.05619490958716721,0.05625,0.0026352618951643544,True
+exp_4,lam=0.450: Pearson corr 12,-0.05778078747437739,-0.05999999999999996,0.017675280286098678,True
+exp_4,lam=0.450: E[X1X3],0.07390624182924865,0.075,0.0035384689100242963,True
+exp_4,lam=0.450: Pearson corr 13,0.11495512406896428,0.12000000000000002,0.02158937196512266,True
+exp_4,lam=0.450: E[X2X3],0.037961916963114635,0.0375,0.001403541226406005,True
+exp_4,lam=0.450: Pearson corr 23,-0.23680349750179974,-0.24,0.011673705529699846,True
+exp_4,"lam=0.450: corr(X1,X2) on face {1,2} (independence)",0.0040967349933098175,0.0,0.03770230905437056,True
+exp_4,"lam=0.450: max |X1 - X3| on face {1,3}",0.0,0.0,0.0,True
+exp_4,"lam=0.450: max |X2 + X3 - 1| on face {2,3}",0.0,0.0,1e-12,True
+exp_4,lam=0.450: max |empirical CDF - closed form| in s.e. units (60 points),1.9216817570708853,0.0,4.5,True
+exp_4,lam=0.500: sampled pattern matches positivity pattern,,,,True
+exp_4,lam=0.500: P(all three positive) = 0,,,,True
+exp_4,lam=0.500: frequency of pattern index 0,0.24968,0.25,0.007745966693414834,True
+exp_4,lam=0.500: frequency of pattern index 1,0.0,0.0,1e-12,True
+exp_4,lam=0.500: frequency of pattern index 2,0.0,0.0,1e-12,True
+exp_4,lam=0.500: frequency of pattern index 3,0.0,0.0,1e-12,True
+exp_4,lam=0.500: frequency of pattern index 4,0.25066,0.25,0.007745966693414834,True
+exp_4,lam=0.500: frequency of pattern index 5,0.25106,0.25,0.007745966693414834,True
+exp_4,lam=0.500: frequency of pattern index 6,0.2486,0.25,0.007745966693414834,True
+exp_4,"lam=0.500: min KS p-value (marginals, X_i | X_i>0, X_i | pattern; Bonferroni level 8.33e-04)",0.07880118646020995,,,True
+exp_4,lam=0.500: E X_1,0.2511316028435024,0.25,0.005784224051908969,True
+exp_4,lam=0.500: Var X_1,0.10455389963338188,0.10416666666666667,0.002178305596868305,True
+exp_4,lam=0.500: E X_2,0.25064999655842335,0.25,0.0057857006221192645,True
+exp_4,lam=0.500: Var X_2,0.10460728652747263,0.10416666666666667,0.0021858013502652662,True
+exp_4,lam=0.500: E X_3,0.24903536766726084,0.25,0.00576007229989219,True
+exp_4,lam=0.500: Var X_3,0.10368260281245407,0.10416666666666667,0.002185945390533152,True
+exp_4,lam=0.500: E[X1X2],0.06309811756141429,0.0625,0.0027755377419626344,True
+exp_4,lam=0.500: Pearson corr 12,0.0014532541215645089,0.0,0.017849671617633414,True
+exp_4,lam=0.500: E[X1X3],0.08331589999962057,0.08333333333333333,0.003704973000291316,True
+exp_4,lam=0.500: Pearson corr 13,0.19953687821282654,0.2,0.02137284095331238,True
+exp_4,lam=0.500: E[X2X3],0.04138526877837743,0.041666666666666664,0.0014505083883472577,True
+exp_4,lam=0.500: Pearson corr 23,-0.20198438461822854,-0.2,0.011980569254192127,True
+exp_4,"lam=0.500: corr(X1,X2) on face {1,2} (independence)",-0.0038935628709460043,0.0,0.03572995518606678,True
+exp_4,"lam=0.500: max |X1 - X3| on face {1,3}",0.0,0.0,0.0,True
+exp_4,"lam=0.500: max |X2 + X3 - 1| on face {2,3}",0.0,0.0,1e-12,True
+exp_4,lam=0.500: max |empirical CDF - closed form| in s.e. units (60 points),1.348931964837651,0.0,4.5,True
+exp_4,corr 12: regression slope on lambda,1.2215207743924517,1.2,0.12487336159783628,True
+exp_4,corr 12: regression intercept,-0.6087201659819353,-0.6,0.05094221810329876,True
+exp_4,corr 13: regression slope on lambda,1.6168231293628599,1.6,0.1529517921949749,True
+exp_4,corr 13: regression intercept,-0.6091657060259918,-0.6,0.06274107154334886,True
+exp_4,corr 23: regression slope on lambda,0.767295567373704,0.8,0.08234304227415569,True
+exp_4,corr 23: regression intercept,-0.5859028528964595,-0.6,0.03343710707328055,True
+exp_4,"E[Y1 Y2] with Y2 = 1 - Y1 (implied by faces {1,3}, {2,3})",0.16659671060080028,0.16666666666666666,0.001333653005965016,True
+exp_4,"E[Y1 Y2] under independence (required by face {1,2})",0.24966228260637774,0.25,0.003955111668561164,True
+exp_4,the two requirements differ (1/6 != 1/4),0.08333333333333334,,,True

@@ -38,6 +38,9 @@ EXP3_LOGNORMAL_CV = [0.3, 0.5, 0.577, 0.65, 1.0, 1.5]  # coefficients of variati
 EXP3_D_GRID = np.linspace(0.0, 8.0, 17)  # retentions for the stop-loss identity, d in [0,8]
 EXP3_GENERAL_WINDOW_TRIALS = 200  # random window-length vectors for the general-window property (implementation choice)
 EXP3_GENERAL_WINDOW_N = 6  # number of windows in each random trial (implementation choice)
+EXP3_SEVERITY_MEAN = 1.0  # common mean of the lognormal severities in the covariance study (implementation choice)
+EXP3_GENERAL_WINDOW_MC = 20_000  # theta draws per random window vector for the coverage-count check (implementation choice)
+EXP3_GENERAL_MARGIN = 0.01  # minimal excess of sum(w) over n-1 in the non-JE trials (implementation choice)
 
 # ----------------------------------------------------------------------------- exp_4 (Definition 3.3, Example 3.10)
 EXP4_LAMBDA_GRID = [1 / 3, 0.35, 0.4, 0.45, 1 / 2]  # lambda grid (not specified in the paper beyond [1/3, 1/2])
@@ -59,12 +62,24 @@ EXP6_N_COMPETITORS = 12  # random m-exclusive competitor pattern laws per (setti
 EXP6_N_PATHS_COMPETITOR = 200_000  # paths per competitor (implementation choice)
 EXP6_PARETO_ALPHA = 6.0  # Pareto tail index of the severities in the moment test (implementation choice)
 EXP6_CONVEX_FUNCTIONS = ("k^2", "exp(k)", "(k-2)+", "k(k-1)/2")  # convex test functions
+EXP6_LEVELS = (2, 3, 4)  # exclusivity levels m (2 = ME, up to n)
+EXP6_Z_MAX = 4.5  # largest admissible standardised Monte Carlo deviation (max over competitors; not in the paper)
+EXP6_IE_PATHS = 20_000  # paths for the pathwise inclusion-exclusion check (implementation choice)
+EXP6_BOX_POINT = 1.0  # common upper corner b_i of the box indicator in (4.3) (implementation choice)
+EXP6_STOP_LOSS_D = 2.0  # retention d of g = (sum x - d)+ in (4.3) (implementation choice)
 
 # ----------------------------------------------------------------------------- exp_7 (Corollary 3.23, Example 3.24, Prop. 3.26)
 EXP7_Q = [0.3, 0.4, 0.2, 0.5, 0.35, 0.25]  # claim probabilities of the six covers (Example 3.24)
 EXP7_LAMINAR = [((0, 1), 1), ((2, 3), 1), ((4, 5), 1), ((0, 1, 2, 3, 4, 5), 2)]  # (block, capacity) pairs
 EXP7_D_GRID = np.linspace(0.0, 10.0, 21)  # retention grid d in [0,10]
 EXP7_N_RANDOM_LAWS = 3  # random pattern laws in P_K(q) for the second K-exclusive vector (implementation choice)
+EXP7_JE_ORDER = (0, 2, 1, 3, 4, 5)  # cover order (1,3,2,4,5,6) of the mislabelled JE wrap-around (0-based)
+EXP7_GRID_POINTS = 200_001  # theta grid points for the exact arc-arithmetic cross-check (implementation choice)
+EXP7_LOGNORMAL = (0.0, 0.75)  # (log-mean, log-sd) of the lognormal severity (implementation choice)
+EXP7_N_VERTEX_TRIALS = 200  # random linear objectives for the vertex-support check (implementation choice)
+EXP7_CONVEX_FUNCTIONS = ("k^2", "exp(k)", "(k-2)+")  # convex test functions of the per-site claim count
+EXP7_Z_MAX = 4.5  # largest admissible standardised Monte Carlo deviation (not in the paper)
+EXP7_Q_VIOLATING = [0.6, 0.5, 0.2, 0.5, 0.35, 0.25]  # q with site sum 1.1 > 1, outside Q(K) (contrast case)
 
 # ----------------------------------------------------------------------------- exp_8 (Theorem 3.22, Example 3.25)
 EXP8_C5_EDGES = [(i, (i + 1) % 5) for i in range(5)]  # exclusion graph C5
@@ -74,6 +89,12 @@ EXP8_STAR_EDGES = [(0, 3), (1, 3), (2, 3)]  # forbidden groups {1,4},{2,4},{3,4}
 EXP8_STAR_Q = [0.5] * 4  # claim probabilities of the four-line example
 EXP8_PERFECT_EDGES = [(0, 3), (0, 4), (1, 3), (1, 4), (2, 3), (2, 4)]  # complete bipartite K_{3,2} (perfect graph)
 EXP8_N_PERFECT_TRIALS = 200  # random q vectors for the perfect-graph check (implementation choice)
+EXP8_N_C5_TRIALS = 400  # random q vectors for the C5 equivalence check (implementation choice)
+EXP8_Q_RANGE = (0.2, 0.8)  # uniform range of the random claim probabilities (implementation choice)
+EXP8_N_STAR_LP = 50  # random linear objectives for the star polytope single-point check (implementation choice)
+EXP8_LAMINAR = [((0, 1), 1), ((2, 3), 1), ((0, 1, 2, 3, 4), 2)]  # laminar contrast family on n = 5 lines (Section 3.5)
+EXP8_LAMINAR_Q = [0.4] * 5  # claim probabilities of the laminar contrast (site sums 0.8 <= 1, tau = 2 <= 2)
+EXP8_Z_MAX = 4.5  # largest admissible standardised Monte Carlo deviation (not in the paper)
 
 # ----------------------------------------------------------------------------- exp_9 (Section 4.1, Examples 4.4, 4.5)
 EXP9_P_EXCEED = 0.1  # exceedance probability per line at the level (Examples 4.4, 4.5)

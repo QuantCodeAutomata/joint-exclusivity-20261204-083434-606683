@@ -1,0 +1,86 @@
+experiment,metric,value,target,tolerance,passed
+exp_7,"site sum [0, 1]",0.7,0.7,1e-09,True
+exp_7,"site [0, 1]: sum <= capacity 1",0.7,,,True
+exp_7,"site sum [2, 3]",0.7,0.7,1e-09,True
+exp_7,"site [2, 3]: sum <= capacity 1",0.7,,,True
+exp_7,"site sum [4, 5]",0.6,0.6,1e-09,True
+exp_7,"site [4, 5]: sum <= capacity 1",0.6,,,True
+exp_7,tau,2.0,2.0,1e-09,True
+exp_7,(3.23) admissible: laminar_admissible,,,,True
+exp_7,tau <= c_N,0.0,,,True
+exp_7,ME impossible (tau > 1),,,,True
+exp_7,exact Lebesgue measure of coverage count 2,1.0,1.0,1e-09,True
+exp_7,exact coverage support = {2},,,,True
+exp_7,theta grid: coverage count 2 everywhere,,,,True
+exp_7,"theta grid: site [0, 1] count in {0,1} (arc total 0.70 <= 1)",1.0,,,True
+exp_7,"theta grid: site [2, 3] count in {0,1} (arc total 0.70 <= 1)",1.0,,,True
+exp_7,"theta grid: site [4, 5] count in {0,1} (arc total 0.60 <= 1)",1.0,,,True
+exp_7,exact pattern law supported on K (no forbidden pattern),,,,True
+exp_7,exact: every active pair is cross-site,,,,True
+exp_7,number of forbidden patterns (64 - |K|),45.0,45.0,0.0,True
+exp_7,MC: total frequency of forbidden patterns,0.0,0.0,0.0,True
+exp_7,MC: P(|A| = 2),1.0,1.0,0.0,True
+exp_7,MC: max standardised deviation of allowed-pattern frequencies,1.9855494621555765,0.0,4.5,True
+exp_7,MC: capacity violation frequency (wrap-around),0.0,0.0,0.0,True
+exp_7,"exact: P(forbidden pattern) of JE wrap-around with order (1,3,2,4,5,6) > 0",0.10000000000000003,,,True
+exp_7,"MC: capacity violation frequency (JE order 1,3,2,4,5,6)",0.100528,0.10000000000000003,0.0013000000000000002,True
+exp_7,"mislabelled JE has |A| in {1,2} only (still JE)",,,,True
+exp_7,independent indicators: capacity violation frequency vs exact,0.38055,0.37504999999999983,0.013793429008104579,True
+exp_7,independent indicators violate capacities,0.37504999999999983,,,True
+exp_7,"site [0, 1] Var count wrap-around (exact)",0.21000000000000002,0.21000000000000002,1e-09,True
+exp_7,"site [0, 1] Var count wrap-around (MC)",0.21028748159999985,0.21000000000000002,0.0022920310216782975,True
+exp_7,"site [0, 1] wrap-around: max z of E f(count) vs exact",1.5700944789835727,0.0,4.5,True
+exp_7,"site [0, 1] Var count independent (exact)",0.4500000000000001,0.44999999999999996,1e-09,True
+exp_7,"site [0, 1] Var count independent (MC)",0.45030917343099974,0.4500000000000001,0.003989087296526013,True
+exp_7,"site [0, 1] independent: max z of E f(count) vs exact",0.0661849373570686,0.0,4.5,True
+exp_7,"site [0, 1] Var count co-monotone (exact; paper quotes 0.81)",0.8100000000000002,,,
+exp_7,"site [0, 1] Var count co-monotone (MC)",0.8099490463360003,0.8100000000000002,0.006534671708797584,True
+exp_7,"site [0, 1] co-monotone: max z of E f(count) vs exact",0.2902413177694459,0.0,4.5,True
+exp_7,"site [0, 1]: wrap-around E f(count) minimal, f=k^2",0.2400000000000001,,,True
+exp_7,"site [0, 1]: wrap-around E f(count) minimal, f=exp(k)",0.35429909304150753,,,True
+exp_7,"site [0, 1]: wrap-around E f(count) minimal, f=(k-2)+",0.0,,,True
+exp_7,"site [2, 3] Var count wrap-around (exact)",0.20999999999999996,0.21000000000000002,1e-09,True
+exp_7,"site [2, 3] Var count wrap-around (MC)",0.20985346604400001,0.20999999999999996,0.0022920310216782967,True
+exp_7,"site [2, 3] wrap-around: max z of E f(count) vs exact",0.798956275059151,0.0,4.5,True
+exp_7,"site [2, 3] Var count independent (exact)",0.4100000000000001,0.41000000000000003,1e-09,True
+exp_7,"site [2, 3] Var count independent (MC)",0.41015435420400004,0.4100000000000001,0.0037062445840513932,True
+exp_7,"site [2, 3] independent: max z of E f(count) vs exact",0.3995580168962786,0.0,4.5,True
+exp_7,"site [2, 3] Var count co-monotone (exact)",0.6099999999999999,,,
+exp_7,"site [2, 3] Var count co-monotone (MC)",0.6101732679039996,0.6099999999999999,0.005120458146424487,True
+exp_7,"site [2, 3] co-monotone: max z of E f(count) vs exact",1.1232802989811912,0.0,4.5,True
+exp_7,"site [2, 3]: wrap-around E f(count) minimal, f=k^2",0.19999999999999996,,,True
+exp_7,"site [2, 3]: wrap-around E f(count) minimal, f=exp(k)",0.29524924420125576,,,True
+exp_7,"site [2, 3]: wrap-around E f(count) minimal, f=(k-2)+",0.0,,,True
+exp_7,"site [4, 5] Var count wrap-around (exact)",0.24,0.24,1e-09,True
+exp_7,"site [4, 5] Var count wrap-around (MC)",0.23992907468399988,0.24,0.002504163056034261,True
+exp_7,"site [4, 5] wrap-around: max z of E f(count) vs exact",0.7227062698672488,0.0,4.5,True
+exp_7,"site [4, 5] Var count independent (exact)",0.4149999999999999,0.415,1e-09,True
+exp_7,"site [4, 5] Var count independent (MC)",0.4144621318790001,0.4149999999999999,0.0037415999231107185,True
+exp_7,"site [4, 5] independent: max z of E f(count) vs exact",0.7700483028044208,0.0,4.5,True
+exp_7,"site [4, 5] Var count co-monotone (exact)",0.7400000000000001,,,
+exp_7,"site [4, 5] Var count co-monotone (MC)",0.7400313081909999,0.7400000000000001,0.006039696961967,True
+exp_7,"site [4, 5] co-monotone: max z of E f(count) vs exact",0.2417956682974873,0.0,4.5,True
+exp_7,"site [4, 5]: wrap-around E f(count) minimal, f=k^2",0.17499999999999993,,,True
+exp_7,"site [4, 5]: wrap-around E f(count) minimal, f=exp(k)",0.2583430886760989,,,True
+exp_7,"site [4, 5]: wrap-around E f(count) minimal, f=(k-2)+",0.0,,,True
+exp_7,|K| (admissible patterns),19.0,19.0,0.0,True
+exp_7,number of maximal cross-site pairs,12.0,12.0,0.0,True
+exp_7,chi = 1 on the 12 cross-site pairs,,,,True
+exp_7,chi = -3 on the 6 singletons,,,,True
+exp_7,chi(empty set),7.0,7.0,0.0,True
+exp_7,same-site pairs are not in K (chi = 0),,,,True
+exp_7,"Pi_S(d) identity, wrap-around, Exp(1): max pathwise error",1.0658141036401503e-14,0.0,1.6584519009364655e-08,True
+exp_7,"Pi_S(d) identity, wrap-around, Exp(1): max error of the means",4.440892098500626e-16,0.0,1.99846691461161e-09,True
+exp_7,explicit form (12 pair stop-losses - 3 x singles) equals Pi_S(d),6.938893903907228e-18,0.0,1.99846691461161e-09,True
+exp_7,"Pi_S(d) identity, wrap-around, lognormal(0,0.75): max pathwise error",3.552713678800501e-14,0.0,4.96578532254088e-08,True
+exp_7,"Pi_S(d) identity, wrap-around, lognormal(0,0.75): max error of the means",3.469446951953614e-18,0.0,2.6491614273962376e-09,True
+exp_7,"Pi_S(d) identity, wrap-around, Exp(mean i): max pathwise error",4.263256414560601e-14,0.0,8.531837667072677e-08,True
+exp_7,"Pi_S(d) identity, wrap-around, Exp(mean i): max error of the means",0.0,0.0,6.951232555385997e-09,True
+exp_7,"Pi_S(d) identity, random law 1 in P_K(q): max pathwise error",1.2434497875801753e-14,0.0,1.4596593034765474e-08,True
+exp_7,"Pi_S(d) identity, random law 2 in P_K(q): max pathwise error",1.2434497875801753e-14,0.0,1.756165704859776e-08,True
+exp_7,"Pi_S(d) identity, random law 3 in P_K(q): max pathwise error",1.0658141036401503e-14,0.0,1.9536366383447724e-08,True
+exp_7,LP: q in Q(K) feasible,,,,True
+exp_7,max number of patterns charged by a vertex,6.0,,,True
+exp_7,no separating witness for q,-2.220446049250313e-16,,,True
+exp_7,contrast: q with site sum 1.1 infeasible by LP,,,,True
+exp_7,contrast: q with site sum 1.1 has a separating witness,0.3999999999999999,,,True

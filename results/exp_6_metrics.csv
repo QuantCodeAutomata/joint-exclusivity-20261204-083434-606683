@@ -1,0 +1,164 @@
+experiment,metric,value,target,tolerance,passed
+exp_6,n4_q0.45 m=2: admissible iff tau <= m-1,0.8,,,True
+exp_6,n4_q0.45 m=2: LP over P_K feasible iff tau <= m-1,0.0,,,True
+exp_6,n4_q0.45 m=3: admissible iff tau <= m-1,-0.19999999999999996,,,True
+exp_6,n4_q0.45 m=3: LP over P_K feasible iff tau <= m-1,1.0,,,True
+exp_6,n4_q0.45 m=3: Var(kappa*) exact,0.16000000000000014,0.15999999999999998,1e-09,True
+exp_6,"n4_q0.45 m=3: coverage count in {floor, ceil} exactly",,,,True
+exp_6,n4_q0.45 m=3: ceil(tau) <= m-1 so X* is m-exclusive,,,,True
+exp_6,n4_q0.45 m=3 X*: empirical |A| <= m-1,2.0,,,True
+exp_6,n4_q0.45 m=3 X*: max z of E f(|A|) vs exact,0.24254412385745816,0.0,4.5,True
+exp_6,n4_q0.45 m=3 X*: max z of P(X_i>0) vs q_i,0.34574504308946324,0.0,4.5,True
+exp_6,n4_q0.45 m=3: X# arcs fit (max q <= tau/(m-1)),,,,True
+exp_6,n4_q0.45 m=3: Var(kappa#) exact,0.3599999999999999,0.35999999999999993,1e-09,True
+exp_6,n4_q0.45 m=3: P(kappa#=m-1) exact,0.9,0.9,1e-09,True
+exp_6,n4_q0.45 m=3 X#: empirical |A| <= m-1,2.0,,,True
+exp_6,n4_q0.45 m=3 X#: max z of E f(|A|) vs exact,0.05333712640643847,0.0,4.5,True
+exp_6,n4_q0.45 m=3 X#: max z of P(X_i>0) vs q_i,1.6841606748839473,0.0,4.5,True
+exp_6,n4_q0.45 m=3: Var(kappa#) empirical,0.3599487989759999,0.35999999999999993,0.020000000001,True
+exp_6,n4_q0.45 m=3: competitor laws in P_K(q) (marginals exact),,,,True
+exp_6,n4_q0.45 m=3: max z of competitor P(X_i>0) vs exact,1.8330837337668064,0.0,4.5,True
+exp_6,"n4_q0.45 m=3: exact E f(kappa*) <= E f(|A|) <= E f(kappa#), f=k^2",-4.440892098500626e-16,,,True
+exp_6,"n4_q0.45 m=3: max z of competitor E f(|A|), f=k^2",1.1547521810449348,0.0,4.5,True
+exp_6,"n4_q0.45 m=3: exact E f(kappa*) <= E f(|A|) <= E f(kappa#), f=exp(k)",0.0,,,True
+exp_6,"n4_q0.45 m=3: max z of competitor E f(|A|), f=exp(k)",1.1741836125942566,0.0,4.5,True
+exp_6,"n4_q0.45 m=3: exact E f(kappa*) <= E f(|A|) <= E f(kappa#), f=(k-2)+",0.0,,,True
+exp_6,"n4_q0.45 m=3: max z of competitor E f(|A|), f=(k-2)+",0.0,0.0,4.5,True
+exp_6,"n4_q0.45 m=3: exact E f(kappa*) <= E f(|A|) <= E f(kappa#), f=k(k-1)/2",0.0,,,True
+exp_6,"n4_q0.45 m=3: max z of competitor E f(|A|), f=k(k-1)/2",1.1917008462130163,0.0,4.5,True
+exp_6,"n4_q0.45 m=3: Var(|A|) in [0.1600, 0.3600] for all competitors",6.106226635438361e-16,,,True
+exp_6,"n4_q0.45 m=3: E C(|A|,2) in [0.8000, 0.9000] for all competitors",0.0,,,True
+exp_6,n4_q0.45 m=4: admissible iff tau <= m-1,-1.2,,,True
+exp_6,n4_q0.45 m=4: LP over P_K feasible iff tau <= m-1,1.0,,,True
+exp_6,n4_q0.45 m=4: Var(kappa*) exact,0.16000000000000014,0.15999999999999998,1e-09,True
+exp_6,"n4_q0.45 m=4: coverage count in {floor, ceil} exactly",,,,True
+exp_6,n4_q0.45 m=4: ceil(tau) <= m-1 so X* is m-exclusive,,,,True
+exp_6,n4_q0.45 m=4 X*: empirical |A| <= m-1,2.0,,,True
+exp_6,n4_q0.45 m=4 X*: max z of E f(|A|) vs exact,0.4826747557478492,0.0,4.5,True
+exp_6,n4_q0.45 m=4 X*: max z of P(X_i>0) vs q_i,0.5326416032552439,0.0,4.5,True
+exp_6,n4_q0.45 m=4: X# arcs fit (max q <= tau/(m-1)),,,,True
+exp_6,n4_q0.45 m=4: Var(kappa#) exact,2.16,2.16,1e-09,True
+exp_6,n4_q0.45 m=4: P(kappa#=m-1) exact,0.6,0.6,1e-09,True
+exp_6,n4_q0.45 m=4 X#: empirical |A| <= m-1,3.0,,,True
+exp_6,n4_q0.45 m=4 X#: max z of E f(|A|) vs exact,0.03470085891330565,0.0,4.5,True
+exp_6,n4_q0.45 m=4 X#: max z of P(X_i>0) vs q_i,1.0252447470587258,0.0,4.5,True
+exp_6,n4_q0.45 m=4: Var(kappa#) empirical,2.160030597398999,2.16,0.045000000001,True
+exp_6,n4_q0.45 m=4: competitor laws in P_K(q) (marginals exact),,,,True
+exp_6,n4_q0.45 m=4: max z of competitor P(X_i>0) vs exact,2.779492700407625,0.0,4.5,True
+exp_6,"n4_q0.45 m=4: exact E f(kappa*) <= E f(|A|) <= E f(kappa#), f=k^2",0.34748942926712045,,,True
+exp_6,"n4_q0.45 m=4: max z of competitor E f(|A|), f=k^2",2.0312268172770334,0.0,4.5,True
+exp_6,"n4_q0.45 m=4: exact E f(kappa*) <= E f(|A|) <= E f(kappa#), f=exp(k)",1.1604666449801098,,,True
+exp_6,"n4_q0.45 m=4: max z of competitor E f(|A|), f=exp(k)",2.3242185288638764,0.0,4.5,True
+exp_6,"n4_q0.45 m=4: exact E f(kappa*) <= E f(|A|) <= E f(kappa#), f=(k-2)+",0.1276284962391678,,,True
+exp_6,"n4_q0.45 m=4: max z of competitor E f(|A|), f=(k-2)+",2.7306126805310242,0.0,4.5,True
+exp_6,"n4_q0.45 m=4: exact E f(kappa*) <= E f(|A|) <= E f(kappa#), f=k(k-1)/2",0.17374471463356045,,,True
+exp_6,"n4_q0.45 m=4: max z of competitor E f(|A|), f=k(k-1)/2",2.2432776710976396,0.0,4.5,True
+exp_6,"n4_q0.45 m=4: Var(|A|) in [0.1600, 2.1600] for all competitors",0.3474894292671215,,,True
+exp_6,"n4_q0.45 m=4: E C(|A|,2) in [0.8000, 1.8000] for all competitors",0.17374471463356045,,,True
+exp_6,n5_q0.4 m=2: admissible iff tau <= m-1,1.0,,,True
+exp_6,n5_q0.4 m=2: LP over P_K feasible iff tau <= m-1,0.0,,,True
+exp_6,n5_q0.4 m=3: admissible iff tau <= m-1,0.0,,,True
+exp_6,n5_q0.4 m=3: LP over P_K feasible iff tau <= m-1,1.0,,,True
+exp_6,n5_q0.4 m=3: Var(kappa*) exact,0.0,0.0,1e-09,True
+exp_6,"n5_q0.4 m=3: coverage count in {floor, ceil} exactly",,,,True
+exp_6,n5_q0.4 m=3: ceil(tau) <= m-1 so X* is m-exclusive,,,,True
+exp_6,n5_q0.4 m=3 X*: empirical |A| <= m-1,2.0,,,True
+exp_6,n5_q0.4 m=3 X*: max z of E f(|A|) vs exact,0.0,0.0,4.5,True
+exp_6,n5_q0.4 m=3 X*: max z of P(X_i>0) vs q_i,2.070698325059674,0.0,4.5,True
+exp_6,n5_q0.4 m=3: X# arcs fit (max q <= tau/(m-1)),,,,True
+exp_6,n5_q0.4 m=3: Var(kappa#) exact,0.0,0.0,1e-09,True
+exp_6,n5_q0.4 m=3: P(kappa#=m-1) exact,1.0,1.0,1e-09,True
+exp_6,n5_q0.4 m=3 X#: empirical |A| <= m-1,2.0,,,True
+exp_6,n5_q0.4 m=3 X#: max z of E f(|A|) vs exact,0.0,0.0,4.5,True
+exp_6,n5_q0.4 m=3 X#: max z of P(X_i>0) vs q_i,1.719331147738496,0.0,4.5,True
+exp_6,n5_q0.4 m=3: Var(kappa#) empirical,0.0,0.0,0.020000000001,True
+exp_6,n5_q0.4 m=3: competitor laws in P_K(q) (marginals exact),,,,True
+exp_6,n5_q0.4 m=3: max z of competitor P(X_i>0) vs exact,2.220616256726937,0.0,4.5,True
+exp_6,"n5_q0.4 m=3: exact E f(kappa*) <= E f(|A|) <= E f(kappa#), f=k^2",-8.881784197001252e-16,,,True
+exp_6,"n5_q0.4 m=3: max z of competitor E f(|A|), f=k^2",0.0,0.0,4.5,True
+exp_6,"n5_q0.4 m=3: exact E f(kappa*) <= E f(|A|) <= E f(kappa#), f=exp(k)",-1.7763568394002505e-15,,,True
+exp_6,"n5_q0.4 m=3: max z of competitor E f(|A|), f=exp(k)",0.0,0.0,4.5,True
+exp_6,"n5_q0.4 m=3: exact E f(kappa*) <= E f(|A|) <= E f(kappa#), f=(k-2)+",0.0,,,True
+exp_6,"n5_q0.4 m=3: max z of competitor E f(|A|), f=(k-2)+",0.0,0.0,4.5,True
+exp_6,"n5_q0.4 m=3: exact E f(kappa*) <= E f(|A|) <= E f(kappa#), f=k(k-1)/2",-2.220446049250313e-16,,,True
+exp_6,"n5_q0.4 m=3: max z of competitor E f(|A|), f=k(k-1)/2",0.0,0.0,4.5,True
+exp_6,"n5_q0.4 m=3: Var(|A|) in [0.0000, 0.0000] for all competitors",-8.881784197001252e-16,,,True
+exp_6,"n5_q0.4 m=3: E C(|A|,2) in [1.0000, 1.0000] for all competitors",-2.220446049250313e-16,,,True
+exp_6,n5_q0.4 m=4: admissible iff tau <= m-1,-1.0,,,True
+exp_6,n5_q0.4 m=4: LP over P_K feasible iff tau <= m-1,1.0,,,True
+exp_6,n5_q0.4 m=4: Var(kappa*) exact,0.0,0.0,1e-09,True
+exp_6,"n5_q0.4 m=4: coverage count in {floor, ceil} exactly",,,,True
+exp_6,n5_q0.4 m=4: ceil(tau) <= m-1 so X* is m-exclusive,,,,True
+exp_6,n5_q0.4 m=4 X*: empirical |A| <= m-1,2.0,,,True
+exp_6,n5_q0.4 m=4 X*: max z of E f(|A|) vs exact,0.0,0.0,4.5,True
+exp_6,n5_q0.4 m=4 X*: max z of P(X_i>0) vs q_i,1.0678026055290617,0.0,4.5,True
+exp_6,n5_q0.4 m=4: X# arcs fit (max q <= tau/(m-1)),,,,True
+exp_6,n5_q0.4 m=4: Var(kappa#) exact,2.000000000000001,2.0,1e-09,True
+exp_6,n5_q0.4 m=4: P(kappa#=m-1) exact,0.6666666666666666,0.6666666666666666,1e-09,True
+exp_6,n5_q0.4 m=4 X#: empirical |A| <= m-1,3.0,,,True
+exp_6,n5_q0.4 m=4 X#: max z of E f(|A|) vs exact,0.7157733594448126,0.0,4.5,True
+exp_6,n5_q0.4 m=4 X#: max z of P(X_i>0) vs q_i,0.9898025869321531,0.0,4.5,True
+exp_6,n5_q0.4 m=4: Var(kappa#) empirical,1.9989869758559995,2.0,0.045000000001,True
+exp_6,n5_q0.4 m=4: competitor laws in P_K(q) (marginals exact),,,,True
+exp_6,n5_q0.4 m=4: max z of competitor P(X_i>0) vs exact,2.580426772811068,0.0,4.5,True
+exp_6,"n5_q0.4 m=4: exact E f(kappa*) <= E f(|A|) <= E f(kappa#), f=k^2",0.21133341757485447,,,True
+exp_6,"n5_q0.4 m=4: max z of competitor E f(|A|), f=k^2",1.5689600653411409,0.0,4.5,True
+exp_6,"n5_q0.4 m=4: exact E f(kappa*) <= E f(|A|) <= E f(kappa#), f=exp(k)",0.8480499972321898,,,True
+exp_6,"n5_q0.4 m=4: max z of competitor E f(|A|), f=exp(k)",1.591603507939065,0.0,4.5,True
+exp_6,"n5_q0.4 m=4: exact E f(kappa*) <= E f(|A|) <= E f(kappa#), f=(k-2)+",0.10566670878742705,,,True
+exp_6,"n5_q0.4 m=4: max z of competitor E f(|A|), f=(k-2)+",1.5485074595480186,0.0,4.5,True
+exp_6,"n5_q0.4 m=4: exact E f(kappa*) <= E f(|A|) <= E f(kappa#), f=k(k-1)/2",0.10566670878742723,,,True
+exp_6,"n5_q0.4 m=4: max z of competitor E f(|A|), f=k(k-1)/2",1.6319632957492247,0.0,4.5,True
+exp_6,"n5_q0.4 m=4: Var(|A|) in [0.0000, 2.0000] for all competitors",0.2113334175748527,,,True
+exp_6,"n5_q0.4 m=4: E C(|A|,2) in [1.0000, 2.0000] for all competitors",0.10566670878742723,,,True
+exp_6,third moment m=3 random Exp(1): E S^3 - (pair formula + triple term),3.552713678800501e-15,0.0,2.0956384074569716e-08,True
+exp_6,third moment m=3 random Exp(1): triple term = 0 and E S^3 = pair formula,3.552713678800501e-15,0.0,2.0956384074569716e-08,True
+exp_6,third moment m=3 random Pareto(6): E S^3 - (pair formula + triple term),1.7763568394002505e-15,0.0,1.2740745667112744e-08,True
+exp_6,third moment m=3 random Pareto(6): triple term = 0 and E S^3 = pair formula,1.7763568394002505e-15,0.0,1.2740745667112744e-08,True
+exp_6,third moment m=3 X* Exp(1): E S^3 - (pair formula + triple term),0.0,0.0,2.0400000000000004e-08,True
+exp_6,third moment m=3 X* Exp(1): triple term = 0 and E S^3 = pair formula,0.0,0.0,2.0400000000000004e-08,True
+exp_6,third moment m=3 X* Pareto(6): E S^3 - (pair formula + triple term),-3.552713678800501e-15,0.0,1.2239999999999999e-08,True
+exp_6,third moment m=3 X* Pareto(6): triple term = 0 and E S^3 = pair formula,-3.552713678800501e-15,0.0,1.2239999999999999e-08,True
+exp_6,third moment m=3 X# Exp(1): E S^3 - (pair formula + triple term),0.0,0.0,2.16e-08,True
+exp_6,third moment m=3 X# Exp(1): triple term = 0 and E S^3 = pair formula,0.0,0.0,2.16e-08,True
+exp_6,third moment m=3 X# Pareto(6): E S^3 - (pair formula + triple term),-1.7763568394002505e-15,0.0,1.332e-08,True
+exp_6,third moment m=3 X# Pareto(6): triple term = 0 and E S^3 = pair formula,-1.7763568394002505e-15,0.0,1.332e-08,True
+exp_6,third moment m=4 random Exp(1): E S^3 - (pair formula + triple term),4.6629367034256575e-15,0.0,2.566348257880195e-08,True
+exp_6,third moment m=4 random Exp(1): E S^3 strictly exceeds pair formula by triple term,1.6737407120000327,,,True
+exp_6,third moment m=4 random Pareto(6): E S^3 - (pair formula + triple term),-4.440892098500626e-16,0.0,1.8362991630457774e-08,True
+exp_6,third moment m=4 random Pareto(6): E S^3 strictly exceeds pair formula by triple term,2.8922239503360476,,,True
+exp_6,third moment m=4 X* Exp(1): E S^3 - (pair formula + triple term),0.0,0.0,2.0400000000000004e-08,True
+exp_6,third moment m=4 X* Pareto(6): E S^3 - (pair formula + triple term),-3.552713678800501e-15,0.0,1.2239999999999999e-08,True
+exp_6,third moment m=4 X# Exp(1): E S^3 - (pair formula + triple term),1.7763568394002505e-15,0.0,3.6000000000000005e-08,True
+exp_6,third moment m=4 X# Exp(1): E S^3 strictly exceeds pair formula by triple term,3.6000000000000014,,,True
+exp_6,third moment m=4 X# Pareto(6): E S^3 - (pair formula + triple term),-1.7763568394002505e-15,0.0,2.92608e-08,True
+exp_6,third moment m=4 X# Pareto(6): E S^3 strictly exceeds pair formula by triple term,6.220799999999997,,,True
+exp_6,third moment m=3 X* Exp(1): z of empirical E S^3 vs exact,0.12987322185148542,0.0,4.5,True
+exp_6,third moment m=3 X* Exp(1): triple-position count max,2.0,,,
+exp_6,third moment m=4 X# Exp(1): z of empirical E S^3 vs exact,0.05852160469466714,0.0,4.5,True
+exp_6,third moment m=4 X# Exp(1): triple-position count max,3.0,,,
+exp_6,third moment m=4 X# Exp(1): empirical E S^3 exceeds pair formula,3.5934411707384015,,,True
+exp_6,(4.3) n4_q0.45 m=3: sum of coefficients,1.0,1.0,1e-12,True
+exp_6,(4.3) n4_q0.45 m=3 X* box: max pathwise error,0.0,0.0,1e-09,True
+exp_6,(4.3) n4_q0.45 m=3 X* stop-loss: max pathwise error,1.7763568394002505e-15,0.0,1e-09,True
+exp_6,(4.3) n4_q0.45 m=3 X# box: max pathwise error,0.0,0.0,1e-09,True
+exp_6,(4.3) n4_q0.45 m=3 X# stop-loss: max pathwise error,8.881784197001252e-16,0.0,1e-09,True
+exp_6,(4.3) n4_q0.45 m=4: sum of coefficients,1.0,1.0,1e-12,True
+exp_6,(4.3) n4_q0.45 m=4 X* box: max pathwise error,0.0,0.0,1e-09,True
+exp_6,(4.3) n4_q0.45 m=4 X* stop-loss: max pathwise error,1.7763568394002505e-15,0.0,1e-09,True
+exp_6,(4.3) n4_q0.45 m=4 X# box: max pathwise error,0.0,0.0,1e-09,True
+exp_6,(4.3) n4_q0.45 m=4 X# stop-loss: max pathwise error,3.552713678800501e-15,0.0,1e-09,True
+exp_6,(4.3) n5_q0.4 m=3: sum of coefficients,1.0,1.0,1e-12,True
+exp_6,(4.3) n5_q0.4 m=3 X* box: max pathwise error,0.0,0.0,1e-09,True
+exp_6,(4.3) n5_q0.4 m=3 X* stop-loss: max pathwise error,5.329070518200751e-15,0.0,1e-09,True
+exp_6,(4.3) n5_q0.4 m=3 X# box: max pathwise error,0.0,0.0,1e-09,True
+exp_6,(4.3) n5_q0.4 m=3 X# stop-loss: max pathwise error,3.552713678800501e-15,0.0,1e-09,True
+exp_6,(4.3) n5_q0.4 m=4: sum of coefficients,1.0,1.0,1e-12,True
+exp_6,(4.3) n5_q0.4 m=4 X* box: max pathwise error,0.0,0.0,1e-09,True
+exp_6,(4.3) n5_q0.4 m=4 X* stop-loss: max pathwise error,1.0658141036401503e-14,0.0,1e-09,True
+exp_6,(4.3) n5_q0.4 m=4 X# box: max pathwise error,0.0,0.0,1e-09,True
+exp_6,(4.3) n5_q0.4 m=4 X# stop-loss: max pathwise error,8.881784197001252e-15,0.0,1e-09,True
+exp_6,(4.3) m=2 contrast independent indicators box: identity fails,3.0,,,True
+exp_6,(4.3) m=2 contrast independent indicators stop-loss: identity fails,5.366591788184225,,,True
+exp_6,"(4.3) m=2 contrast X* (not 2-exclusive, tau=1.8) box: identity fails",1.0,,,True
+exp_6,"(4.3) m=2 contrast X* (not 2-exclusive, tau=1.8) stop-loss: identity fails",2.000000000000001,,,True

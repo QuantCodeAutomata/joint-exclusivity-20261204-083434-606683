@@ -1,0 +1,49 @@
+experiment,metric,value,target,tolerance,passed
+exp_8,C5: number of subsets enumerated,32.0,32.0,0.0,True
+exp_8,C5: library stable_sets equals enumeration,,,,True
+exp_8,C5: number of stable sets,11.0,11.0,0.0,True
+exp_8,C5: max stable-set size,2.0,2.0,0.0,True
+exp_8,C5: no stable set with more than 2 elements,,,,True
+exp_8,C5: stable sets by size 1 + 5 + 5,11.0,,,True
+exp_8,C5: h_K(1),2.0,2.0,0.0,True
+exp_8,C5 q=1/2: every edge inequality q_i + q_j <= 1 holds (all equal 1),1.0,,,True
+exp_8,C5 q=1/2: polytope LP infeasible,,,,True
+exp_8,C5 q=1/2: sum w_i q_i - h_K(w) for w = 1,0.5,0.5,1e-09,True
+exp_8,C5 q=1/2: separating_witness finds a violation,0.5,,,True
+exp_8,C5 q=1/2: tau,2.5,2.5,1e-09,True
+exp_8,C5 q=1/2: tau > h_K(1) hence no admissible vector (|A| <= 2 forces E|A| <= 2),,,,True
+exp_8,C5 q=2/5: pattern law sums to 1,1.0,1.0,1e-09,True
+exp_8,C5 q=2/5: each line lies in exactly two patterns,,,,True
+exp_8,C5 q=2/5: balance constraints p in P_K(q),,,,True
+exp_8,C5 q=2/5: patterns are stable sets,,,,True
+exp_8,C5 q=2/5: polytope LP feasible,,,,True
+exp_8,C5 q=2/5: separating_witness finds no violation,,,,True
+exp_8,C5 q=2/5: exactly two claims per period,,,,True
+exp_8,C5 q=2/5: edge violation count,0.0,0.0,0.0,True
+exp_8,C5 q=2/5: max z of P(X_i>0) vs 2/5,1.1798375594404977,0.0,4.5,True
+exp_8,C5 q=2/5: min KS p-value (zero-inflated Exp(1) marginal; Bonferroni over the 10 KS tests),0.23905793861936087,,,True
+exp_8,C5 q=2/5: min KS p-value (positive part Exp(1); Bonferroni over the 10 KS tests),0.5424765082780566,,,True
+exp_8,"star: admissible patterns = subsets of {1,2,3} plus {4}",9.0,,,True
+exp_8,star: max over coordinates of min_p p_I - p_I*,0.0,0.0,1e-09,True
+exp_8,star: max over coordinates of max_p p_I - p_I*,0.0,0.0,1e-09,True
+exp_8,star: random-objective LPs all return p_{4} = p_{123} = 1/2,0.0,0.0,1e-09,True
+exp_8,"star: |A| in {1, 3}",,,,True
+exp_8,star: tau = 2,2.0,2.0,1e-09,True
+exp_8,star: z of P(|A|=1) vs 1/2,1.7540000000000333,0.0,4.5,True
+exp_8,star: z of P(|A|=3) vs 1/2,1.7540000000000333,0.0,4.5,True
+exp_8,star: z of E|A| vs tau = 2,1.7540026981107906,0.0,4.5,True
+exp_8,C5: LP feasible <=> no separating witness (agreements out of 400),400.0,400.0,0.0,True
+exp_8,C5: both feasible and infeasible q occur (feasible count),30.0,,,True
+exp_8,C5: LP feasible => clique inequalities hold (necessity),400.0,400.0,0.0,True
+exp_8,bipartite: LP feasible <=> no separating witness (agreements out of 200),200.0,200.0,0.0,True
+exp_8,bipartite: both feasible and infeasible q occur (feasible count),18.0,,,True
+exp_8,bipartite: LP feasible => clique inequalities hold (necessity),200.0,200.0,0.0,True
+exp_8,bipartite (perfect): clique inequalities <=> LP feasibility (agreements),200.0,200.0,0.0,True
+exp_8,bipartite (perfect): edges hold but LP infeasible (count),0.0,0.0,0.0,True
+exp_8,C5: edges hold but LP infeasible (count > 0),14.0,,,True
+exp_8,C5: LP feasible <=> edge inequalities and sum q <= 2 (agreements),400.0,400.0,0.0,True
+exp_8,"laminar n=5: (3.23) holds (site sums 0.8, tau = 2 <= 2)",2.0,,,True
+exp_8,laminar n=5: wrap-around has |A| = 2,,,,True
+exp_8,laminar n=5: same-block pair frequency (count),0.0,0.0,0.0,True
+exp_8,laminar n=5: exact pattern law supported on laminar patterns,,,,True
+exp_8,contrast: C5 with q = 1/2 admits no vector (LP infeasible),,,,True

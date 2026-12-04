@@ -245,3 +245,16 @@ def draw_super_risk(q: Sequence[float], c: int, n_paths: int, rng: np.random.Gen
     x[:, r:] = pooled[:, None] * mask
     return {"X": x, "u": u, "theta": theta, "r": r, "t": t, "mask": mask}
 
+
+
+# --------------------------------------------------------------------------- Proposition 3.17 (two-point X#)
+def draw_sharp_two_point(q: Sequence[float], m: int, n_paths: int, rng: np.random.Generator, severities) -> dict:
+    """Most concentrated m-exclusive vector X# with exact marginals P(X_i > 0) = q_i (Proposition 3.17).
+
+    theta ~ U[0, 1); arcs of lengths q_i tile a circle of circumference omega = tau/(m-1) <= 1 and only
+    theta < omega is covered, so kappa# = m-1 with probability omega and 0 otherwise.
+    """
+    omega = sharp_circle_length(q, m)
+    theta = rng.random(n_paths)
+    mask = arc_membership(theta, q, omega) & (theta < omega)[:, None]
+    return {"X": draw_from_masks(mask, severities, rng), "theta": theta, "mask": mask}
