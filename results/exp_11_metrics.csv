@@ -1,0 +1,96 @@
+experiment,metric,value,target,tolerance,passed
+exp_11,A_n10_q0.15 c=2: r = 0,0.0,,,True
+exp_11,A_n10_q0.15 c=2: t,0.7499999999999999,0.75,1e-12,True
+exp_11,"A_n10_q0.15 c=2: q_i > t for i <= r, q_j <= t for j > r, t <= 1",,,,True
+exp_11,A_n10_q0.15 c=2: pooled mass (c - r) t = sum_{j>r} q_j,1.4999999999999998,1.4999999999999998,1e-12,True
+exp_11,A_n10_q0.15 c=2: pooled arcs q_j/t cover every theta exactly c - r = 2 times (exact),1.0,,,True
+exp_11,A_n10_q0.15 c=2: marginals zero-inflated Exp(1): min KS p-value (Bonferroni over lines),0.11961905685835528,,,True
+exp_11,A_n10_q0.15 c=2: empirical max |A| <= c = 2,2.0,,,True
+exp_11,A_n10_q0.15 c=2: |A| = c on every year with U > 1 - t,,,,True
+exp_11,A_n10_q0.15 c=2: P(|A| = c) vs t (z),0.2078460969086013,0.0,4.5,True
+exp_11,A_n10_q0.15 c=2: pooled lines share one severity (max spread within a year),0.0,0.0,1e-12,True
+exp_11,A_n10_q0.15 c=2: max z of Monte Carlo Pi_S#(d) vs quadrature,0.9549718254806463,0.0,4.5,True
+exp_11,A_n10_q0.15 c=2: TVaR_0.99 closed form vs quantile quadrature,10.634976227072618,10.634976227072595,1e-09,True
+exp_11,A_n10_q0.15 c=2: TVaR_0.99 closed form vs paper,10.634976227072618,10.64,0.006,True
+exp_11,A_n10_q0.15 c=2: TVaR_0.99 Monte Carlo vs closed form,10.637486865268395,10.634976227072618,0.12756936829981844,True
+exp_11,A_n10_q0.15 c=2: Var(S#) Monte Carlo vs quadrature,3.7426944335961236,3.7499999999998876,0.050226223549035484,True
+exp_11,A_n10_q0.15 c=2: Var(S#) quadrature vs paper,3.7499999999998876,3.75,0.006,True
+exp_11,A_n10_q0.15 c=2: Var(S#) exact t 2 c^2 - tau^2,3.7499999999999996,3.75,0.006,True
+exp_11,"A_n10_q0.15 c=2: min over 8 competitors and d of Pi_S#(d) - Pi_S(d), independent severities",2.220446049250313e-16,,,True
+exp_11,"A_n10_q0.15 c=2: max |Pi_S(0) - tau|, independent severities",1.1102230246251565e-15,0.0,1e-09,True
+exp_11,"A_n10_q0.15 c=2: min over 8 competitors and d of Pi_S#(d) - Pi_S(d), common severity",2.220446049250313e-16,,,True
+exp_11,"A_n10_q0.15 c=2: max |Pi_S(0) - tau|, common severity",1.1102230246251565e-15,0.0,1e-09,True
+exp_11,A_n10_q0.15 c=2: Pi_S#(0) = tau,1.500000000000001,1.4999999999999998,1e-09,True
+exp_11,A_n10_q0.15 c=2: Monte Carlo of a competitor (independent severities): max z vs exact,1.7190758049850385,0.0,4.5,True
+exp_11,"A_n10_q0.15 c=2: X# pattern law with a common severity attains Pi_S#, max abs error",4.4440645015858895e-14,0.0,1e-09,True
+exp_11,A_n10_q0.15 c=9: r = 0,0.0,,,True
+exp_11,A_n10_q0.15 c=9: t,0.16666666666666663,0.16666666666666666,1e-12,True
+exp_11,"A_n10_q0.15 c=9: q_i > t for i <= r, q_j <= t for j > r, t <= 1",,,,True
+exp_11,A_n10_q0.15 c=9: pooled mass (c - r) t = sum_{j>r} q_j,1.4999999999999996,1.4999999999999998,1e-12,True
+exp_11,A_n10_q0.15 c=9: pooled arcs q_j/t cover every theta exactly c - r = 9 times (exact),1.0,,,True
+exp_11,A_n10_q0.15 c=9: marginals zero-inflated Exp(1): min KS p-value (Bonferroni over lines),0.15258470593487305,,,True
+exp_11,A_n10_q0.15 c=9: empirical max |A| <= c = 9,9.0,,,True
+exp_11,A_n10_q0.15 c=9: |A| = c on every year with U > 1 - t,,,,True
+exp_11,A_n10_q0.15 c=9: P(|A| = c) vs t (z),0.2799557107830799,0.0,4.5,True
+exp_11,A_n10_q0.15 c=9: pooled lines share one severity (max spread within a year),0.0,0.0,1e-12,True
+exp_11,A_n10_q0.15 c=9: max z of Monte Carlo Pi_S#(d) vs quadrature,0.7353928496550743,0.0,4.5,True
+exp_11,A_n10_q0.15 c=9: TVaR_0.99 closed form vs quantile quadrature,34.32069645084031,34.320696450840224,1e-09,True
+exp_11,A_n10_q0.15 c=9: TVaR_0.99 closed form vs paper,34.32069645084031,34.32,0.006,True
+exp_11,A_n10_q0.15 c=9: TVaR_0.99 Monte Carlo vs closed form,34.215156824274246,34.32069645084031,0.5717024090715862,True
+exp_11,A_n10_q0.15 c=9: Var(S#) Monte Carlo vs quadrature,24.707707001654313,24.749999999998735,0.65575220266993,True
+exp_11,A_n10_q0.15 c=9: Var(S#) quadrature vs paper,24.749999999998735,24.75,0.006,True
+exp_11,A_n10_q0.15 c=9: Var(S#) exact t 2 c^2 - tau^2,24.749999999999993,24.75,0.006,True
+exp_11,"A_n10_q0.15 c=9: min over 8 competitors and d of Pi_S#(d) - Pi_S(d), independent severities",1.7763568394002505e-15,,,True
+exp_11,"A_n10_q0.15 c=9: max |Pi_S(0) - tau|, independent severities",3.8191672047105385e-14,0.0,1e-09,True
+exp_11,"A_n10_q0.15 c=9: min over 8 competitors and d of Pi_S#(d) - Pi_S(d), common severity",1.7763568394002505e-15,,,True
+exp_11,"A_n10_q0.15 c=9: max |Pi_S(0) - tau|, common severity",3.8191672047105385e-14,0.0,1e-09,True
+exp_11,A_n10_q0.15 c=9: Pi_S#(0) = tau,1.5000000000000027,1.4999999999999998,1e-09,True
+exp_11,A_n10_q0.15 c=9: Monte Carlo of a competitor (independent severities): max z vs exact,1.2176133666528484,0.0,4.5,True
+exp_11,"A_n10_q0.15 c=9: X# pattern law with a common severity attains Pi_S#, max abs error",2.5471291742462654e-13,0.0,1e-09,True
+exp_11,B_n4_exampleB3 c=2: r = 1,1.0,,,True
+exp_11,B_n4_exampleB3 c=2: t,0.8499999999999999,0.85,1e-12,True
+exp_11,"B_n4_exampleB3 c=2: q_i > t for i <= r, q_j <= t for j > r, t <= 1",,,,True
+exp_11,B_n4_exampleB3 c=2: pooled mass (c - r) t = sum_{j>r} q_j,0.8499999999999999,0.8499999999999999,1e-12,True
+exp_11,B_n4_exampleB3 c=2: pooled arcs q_j/t cover every theta exactly c - r = 1 times (exact),1.0,,,True
+exp_11,B_n4_exampleB3 c=2: marginals zero-inflated Exp(1): min KS p-value (Bonferroni over lines),0.030540744382671514,,,True
+exp_11,B_n4_exampleB3 c=2: empirical max |A| <= c = 2,2.0,,,True
+exp_11,B_n4_exampleB3 c=2: |A| = c on every year with U > 1 - t,,,,True
+exp_11,B_n4_exampleB3 c=2: P(|A| = c) vs t (z),0.2688537761336467,0.0,4.5,True
+exp_11,B_n4_exampleB3 c=2: pooled lines share one severity (max spread within a year),0.0,0.0,1e-12,True
+exp_11,B_n4_exampleB3 c=2: max z of Monte Carlo Pi_S#(d) vs quadrature,1.373332672532583,0.0,4.5,True
+exp_11,B_n4_exampleB3 c=2: TVaR_0.99 closed form vs quantile quadrature,10.996528148090855,10.996528148090839,1e-09,True
+exp_11,B_n4_exampleB3 c=2: TVaR_0.99 closed form vs paper,10.996528148090855,11.0,0.006,True
+exp_11,B_n4_exampleB3 c=2: TVaR_0.99 Monte Carlo vs closed form,10.989844793464195,10.996528148090855,0.1263029881712871,True
+exp_11,B_n4_exampleB3 c=2: Var(S#) Monte Carlo vs quadrature,3.9553039841984994,3.949083579687837,0.05075798286021922,True
+exp_11,"B_n4_exampleB3 c=2: min over 8 competitors and d of Pi_S#(d) - Pi_S(d), independent severities",-1.7763568394002505e-15,,,True
+exp_11,"B_n4_exampleB3 c=2: max |Pi_S(0) - tau|, independent severities",6.661338147750939e-16,0.0,1e-09,True
+exp_11,"B_n4_exampleB3 c=2: min over 8 competitors and d of Pi_S#(d) - Pi_S(d), common severity",-1.7763568394002505e-15,,,True
+exp_11,"B_n4_exampleB3 c=2: max |Pi_S(0) - tau|, common severity",6.661338147750939e-16,0.0,1e-09,True
+exp_11,B_n4_exampleB3 c=2: Pi_S#(0) = tau,1.7999999999999987,1.7999999999999998,1e-09,True
+exp_11,B_n4_exampleB3 c=2: Monte Carlo of a competitor (independent severities): max z vs exact,0.9245564593437182,0.0,4.5,True
+exp_11,B_n4_exampleB3 c=3: r = 1,1.0,,,True
+exp_11,B_n4_exampleB3 c=3: t,0.42499999999999993,0.425,1e-12,True
+exp_11,"B_n4_exampleB3 c=3: q_i > t for i <= r, q_j <= t for j > r, t <= 1",,,,True
+exp_11,B_n4_exampleB3 c=3: pooled mass (c - r) t = sum_{j>r} q_j,0.8499999999999999,0.8499999999999999,1e-12,True
+exp_11,B_n4_exampleB3 c=3: pooled arcs q_j/t cover every theta exactly c - r = 2 times (exact),1.0,,,True
+exp_11,B_n4_exampleB3 c=3: marginals zero-inflated Exp(1): min KS p-value (Bonferroni over lines),0.30806728248657134,,,True
+exp_11,B_n4_exampleB3 c=3: empirical max |A| <= c = 3,3.0,,,True
+exp_11,B_n4_exampleB3 c=3: |A| = c on every year with U > 1 - t,,,,True
+exp_11,B_n4_exampleB3 c=3: P(|A| = c) vs t (z),0.69789599764544,0.0,4.5,True
+exp_11,B_n4_exampleB3 c=3: pooled lines share one severity (max spread within a year),0.0,0.0,1e-12,True
+exp_11,B_n4_exampleB3 c=3: max z of Monte Carlo Pi_S#(d) vs quadrature,0.8759221109937461,0.0,4.5,True
+exp_11,B_n4_exampleB3 c=3: TVaR_0.99 closed form vs quantile quadrature,15.052885043461279,15.052885043461249,1e-09,True
+exp_11,B_n4_exampleB3 c=3: TVaR_0.99 closed form vs paper,15.052885043461279,15.05,0.006,True
+exp_11,B_n4_exampleB3 c=3: TVaR_0.99 Monte Carlo vs closed form,15.037695253384541,15.052885043461279,0.19180869149569918,True
+exp_11,B_n4_exampleB3 c=3: Var(S#) Monte Carlo vs quadrature,6.812430944577717,6.82743378663847,0.10566125985249311,True
+exp_11,"B_n4_exampleB3 c=3: min over 8 competitors and d of Pi_S#(d) - Pi_S(d), independent severities",1.3988810110276972e-14,,,True
+exp_11,"B_n4_exampleB3 c=3: max |Pi_S(0) - tau|, independent severities",2.220446049250313e-16,0.0,1e-09,True
+exp_11,"B_n4_exampleB3 c=3: min over 8 competitors and d of Pi_S#(d) - Pi_S(d), common severity",1.3988810110276972e-14,,,True
+exp_11,"B_n4_exampleB3 c=3: max |Pi_S(0) - tau|, common severity",2.220446049250313e-16,0.0,1e-09,True
+exp_11,B_n4_exampleB3 c=3: Pi_S#(0) = tau,1.800000000000014,1.7999999999999998,1e-09,True
+exp_11,B_n4_exampleB3 c=3: Monte Carlo of a competitor (independent severities): max z vs exact,1.1354755048859708,0.0,4.5,True
+exp_11,Setting A comonotone: TVaR_0.99 = 10 (1 + log 15),37.08050201102209,37.08,0.006,True
+exp_11,Setting A comonotone: Var = 200 q - tau^2,27.75,27.75,0.006,True
+exp_11,Example B.3 comonotone TVaR_0.99: quantile integrals vs closed form,18.506154608306097,18.506154608306097,1e-09,True
+exp_11,Example B.3 comonotone TVaR_0.99 vs paper,18.506154608306097,18.51,0.006,True
+exp_11,Example B.3 TVaR_0.99: S#(c=2) <= S#(c=3) <= comonotone and independence <= comonotone,8.246943854844423,,,True

@@ -1,0 +1,123 @@
+experiment,metric,value,target,tolerance,passed
+exp_14,polytope vs LP projection of pattern-law polytope: max |min/max difference| over 207 functionals,1.1102230246251565e-16,0.0,1e-09,True
+exp_14,"polytope vertices are exactly (1/2,0,0), (0,1/2,0), (0,0,1/2), (1/4,1/4,1/4)",4.0,,,True
+exp_14,polytope: max total pair mass,0.75,0.75,1e-09,True
+exp_14,polytope: min total pair mass,0.5,0.5,1e-09,True
+exp_14,case1: Gamma_12(1),1.0,1.0,1e-12,True
+exp_14,case1: Gamma_13(1),0.75,0.75,1e-12,True
+exp_14,case1: Gamma_23(1),0.75,0.75,1e-12,True
+exp_14,case1: Gamma_12(1.75),0.25,0.25,1e-12,True
+exp_14,case1: Gamma_13(1.75),0.5,0.5,1e-12,True
+exp_14,case1: Gamma_23(1.75),0.5,0.5,1e-12,True
+exp_14,case1: Gamma_ij(d) >= 0 on the grid (supermodularity of the stop-loss),0.0,,,True
+exp_14,case2: Gamma_12(1),1.0,1.0,1e-12,True
+exp_14,case2: Gamma_13(1),1.0,1.0,1e-12,True
+exp_14,case2: Gamma_23(1),1.0,1.0,1e-12,True
+exp_14,case2: Gamma_12(2.5),0.5,0.5,1e-12,True
+exp_14,case2: Gamma_13(2.5),0.5,0.5,1e-12,True
+exp_14,case2: Gamma_23(2.5),1.5,1.5,1e-12,True
+exp_14,case2: Gamma_ij(d) >= 0 on the grid (supermodularity of the stop-loss),0.0,,,True
+exp_14,"case1 d=1: optimal face, min of [1.0, 0.0, 0.0].p",0.0,0.0,1e-08,True
+exp_14,"case1 d=1: optimal face, max of [1.0, 0.0, 0.0].p",4.000000330961484e-10,0.0,1e-08,True
+exp_14,"case1 d=1: optimal face, min of [0.0, 1.0, 1.0].p",0.49999999959999997,0.5,1e-08,True
+exp_14,"case1 d=1: optimal face, max of [0.0, 1.0, 1.0].p",0.5,0.5,1e-08,True
+exp_14,"case1 d=1.75: optimal face, min of [1.0, 0.0, 0.0].p",0.49999999959999997,0.5,1e-08,True
+exp_14,"case1 d=1.75: optimal face, max of [1.0, 0.0, 0.0].p",0.5,0.5,1e-08,True
+exp_14,"case1 d=1.75: optimal face, min of [0.0, 1.0, 1.0].p",0.0,0.0,1e-08,True
+exp_14,"case1 d=1.75: optimal face, max of [0.0, 1.0, 1.0].p",4.000000330961484e-10,0.0,1e-08,True
+exp_14,case1 d=1: minimal pair premium sum p_ij Gamma_ij = 3/8,0.375,0.375,1e-09,True
+exp_14,case1 d=7/4: minimal pair premium sum p_ij Gamma_ij = 1/8,0.125,0.125,1e-09,True
+exp_14,case1: p12-ranges of the optimal faces at d=1 and d=7/4 are disjoint: no minimum in convex order,0.49999999919999993,,,True
+exp_14,"case2 d=1: optimal face, min of [1.0, 1.0, 1.0].p",0.7499999999,0.75,1e-08,True
+exp_14,"case2 d=1: optimal face, max of [1.0, 1.0, 1.0].p",0.75,0.75,1e-08,True
+exp_14,"case2 d=1: optimal face, min of [0.0, 0.0, 1.0].p",0.2499999999,0.25,1e-08,True
+exp_14,"case2 d=1: optimal face, max of [0.0, 0.0, 1.0].p",0.2500000001,0.25,1e-08,True
+exp_14,"case2 d=2.5: optimal face, min of [0.0, 0.0, 1.0].p",0.4999999998,0.5,1e-08,True
+exp_14,"case2 d=2.5: optimal face, max of [0.0, 0.0, 1.0].p",0.5,0.5,1e-08,True
+exp_14,"case2 d=2.5: optimal face, min of [1.0, 1.0, 0.0].p",0.0,0.0,1e-08,True
+exp_14,"case2 d=2.5: optimal face, max of [1.0, 1.0, 0.0].p",4.000000330961483e-10,0.0,1e-08,True
+exp_14,case2 d=1: maximal pair premium = 3/4,0.75,0.75,1e-09,True
+exp_14,case2 d=5/2: maximal pair premium = 3/4,0.75,0.75,1e-09,True
+exp_14,case2: p23-ranges of the optimal faces at d=1 and d=5/2 are disjoint: no maximum in convex order,0.24999999969999998,,,True
+exp_14,case1: LP optimum equals best polytope vertex on the d grid (max abs deviation),5.551115123125783e-17,0.0,1e-09,True
+exp_14,"case1: optimal vertex set switches at 5 grid retentions in [0,4]",5.0,,,True
+exp_14,case1: first retention after d=1 at which the optimal vertex set changes,1.5,1.5,1e-09,True
+exp_14,case1: crossing retention of the two retention-optimal structures,1.5000000000000004,1.5,1e-09,True
+exp_14,case1: structure curves swap order (sign of Pi_A - Pi_B at d=1 and d=1.75 differ),-0.015625,,,True
+exp_14,case2: LP optimum equals best polytope vertex on the d grid (max abs deviation),0.0,0.0,1e-09,True
+exp_14,"case2: optimal vertex set switches at 4 grid retentions in [0,4]",4.0,,,True
+exp_14,case2: first retention after d=1 at which the optimal vertex set changes,2.0,2.0,1e-09,True
+exp_14,case2: crossing retention of the two retention-optimal structures,2.0,2.0,1e-09,True
+exp_14,case2: structure curves swap order (sign of Pi_A - Pi_B at d=1 and d=2.5 differ),-0.03125,,,True
+exp_14,"case1 p=(0.0, 0.25, 0.25): weights feasible (pattern law >= 0, polytope inequalities hold)",,,,True
+exp_14,"case1 p=(0.0, 0.25, 0.25): Pi_S(0.5) decomposition = pattern-law formula",1.375,1.375,1e-12,True
+exp_14,"case1 p=(0.0, 0.25, 0.25): Pi_S(1) decomposition = pattern-law formula",0.875,0.875,1e-12,True
+exp_14,"case1 p=(0.0, 0.25, 0.25): Pi_S(1.75) decomposition = pattern-law formula",0.5625,0.5625,1e-12,True
+exp_14,"case1 p=(0.0, 0.25, 0.25): Pi_S(2.5) decomposition = pattern-law formula",0.375,0.375,1e-12,True
+exp_14,"case1 p=(0.0, 0.25, 0.25): P(A = {1,2}) z-score",0.0,0.0,4.0,True
+exp_14,"case1 p=(0.0, 0.25, 0.25): P(A = {1,3}) z-score",2.7043086608842195,0.0,4.0,True
+exp_14,"case1 p=(0.0, 0.25, 0.25): P(A = {2,3}) z-score",0.9099040242428628,0.0,4.0,True
+exp_14,"case1 p=(0.0, 0.25, 0.25): MC Pi_S(0.5) vs decomposition",1.3735415,1.375,0.004972703085283638,True
+exp_14,"case1 p=(0.0, 0.25, 0.25): MC Pi_S(1) vs decomposition",0.8735415,0.875,0.004972703085283638,True
+exp_14,"case1 p=(0.0, 0.25, 0.25): MC Pi_S(1.75) vs decomposition",0.561537,0.5625,0.0038948878250709327,True
+exp_14,"case1 p=(0.0, 0.25, 0.25): MC Pi_S(2.5) vs decomposition",0.374358,0.375,0.0025965918837139554,True
+exp_14,"case1 p=(0.5, 0.0, 0.0): weights feasible (pattern law >= 0, polytope inequalities hold)",,,,True
+exp_14,"case1 p=(0.5, 0.0, 0.0): Pi_S(0.5) decomposition = pattern-law formula",1.375,1.375,1e-12,True
+exp_14,"case1 p=(0.5, 0.0, 0.0): Pi_S(1) decomposition = pattern-law formula",1.0,1.0,1e-12,True
+exp_14,"case1 p=(0.5, 0.0, 0.0): Pi_S(1.75) decomposition = pattern-law formula",0.4375,0.4375,1e-12,True
+exp_14,"case1 p=(0.5, 0.0, 0.0): Pi_S(2.5) decomposition = pattern-law formula",0.125,0.125,1e-12,True
+exp_14,"case1 p=(0.5, 0.0, 0.0): P(A = {1,2}) z-score",1.3060000000000294,0.0,4.0,True
+exp_14,"case1 p=(0.5, 0.0, 0.0): P(A = {1,3}) z-score",0.0,0.0,4.0,True
+exp_14,"case1 p=(0.5, 0.0, 0.0): P(A = {2,3}) z-score",0.0,0.0,4.0,True
+exp_14,"case1 p=(0.5, 0.0, 0.0): MC Pi_S(0.5) vs decomposition",1.374622,1.375,0.0035687305475467696,True
+exp_14,"case1 p=(0.5, 0.0, 0.0): MC Pi_S(1) vs decomposition",0.999567,1.0,0.00282657902876059,True
+exp_14,"case1 p=(0.5, 0.0, 0.0): MC Pi_S(1.75) vs decomposition",0.4369845,0.4375,0.0019187992995604302,True
+exp_14,"case1 p=(0.5, 0.0, 0.0): MC Pi_S(2.5) vs decomposition",0.1247285,0.125,0.0008653974938343621,True
+exp_14,"case1 p=(0.2, 0.15, 0.15): weights feasible (pattern law >= 0, polytope inequalities hold)",,,,True
+exp_14,"case1 p=(0.2, 0.15, 0.15): Pi_S(0.5) decomposition = pattern-law formula",1.375,1.375,1e-12,True
+exp_14,"case1 p=(0.2, 0.15, 0.15): Pi_S(1) decomposition = pattern-law formula",0.925,0.925,1e-12,True
+exp_14,"case1 p=(0.2, 0.15, 0.15): Pi_S(1.75) decomposition = pattern-law formula",0.5125,0.5125,1e-12,True
+exp_14,"case1 p=(0.2, 0.15, 0.15): Pi_S(2.5) decomposition = pattern-law formula",0.275,0.27499999999999997,1e-12,True
+exp_14,"case1 p=(0.2, 0.15, 0.15): P(A = {1,2}) z-score",0.7925000000000293,0.0,4.0,True
+exp_14,"case1 p=(0.2, 0.15, 0.15): P(A = {1,3}) z-score",1.5599120136072082,0.0,4.0,True
+exp_14,"case1 p=(0.2, 0.15, 0.15): P(A = {2,3}) z-score",1.9855971591516826,0.0,4.0,True
+exp_14,"case1 p=(0.2, 0.15, 0.15): MC Pi_S(0.5) vs decomposition",1.376757,1.375,0.0044718446547436855,True
+exp_14,"case1 p=(0.2, 0.15, 0.15): MC Pi_S(1) vs decomposition",0.9267955,0.925,0.004260649437280343,True
+exp_14,"case1 p=(0.2, 0.15, 0.15): MC Pi_S(1.75) vs decomposition",0.514155,0.5125,0.0032670889461620376,True
+exp_14,"case1 p=(0.2, 0.15, 0.15): MC Pi_S(2.5) vs decomposition",0.2760135,0.275,0.0021452190492754902,True
+exp_14,"case2 p=(0.25, 0.25, 0.25): weights feasible (pattern law >= 0, polytope inequalities hold)",,,,True
+exp_14,"case2 p=(0.25, 0.25, 0.25): Pi_S(0.5) decomposition = pattern-law formula",2.125,2.125,1e-12,True
+exp_14,"case2 p=(0.25, 0.25, 0.25): Pi_S(1) decomposition = pattern-law formula",1.75,1.75,1e-12,True
+exp_14,"case2 p=(0.25, 0.25, 0.25): Pi_S(1.75) decomposition = pattern-law formula",1.1875,1.1875,1e-12,True
+exp_14,"case2 p=(0.25, 0.25, 0.25): Pi_S(2.5) decomposition = pattern-law formula",0.625,0.625,1e-12,True
+exp_14,"case2 p=(0.25, 0.25, 0.25): P(A = {1,2}) z-score",0.3718135733581062,0.0,4.0,True
+exp_14,"case2 p=(0.25, 0.25, 0.25): P(A = {1,3}) z-score",0.05311622476543459,0.0,4.0,True
+exp_14,"case2 p=(0.25, 0.25, 0.25): P(A = {2,3}) z-score",1.7343602086456396,0.0,4.0,True
+exp_14,"case2 p=(0.25, 0.25, 0.25): MC Pi_S(0.5) vs decomposition",2.1271685,2.125,0.005170228502886932,True
+exp_14,"case2 p=(0.25, 0.25, 0.25): MC Pi_S(1) vs decomposition",1.751885,1.75,0.004357837899361985,True
+exp_14,"case2 p=(0.25, 0.25, 0.25): MC Pi_S(1.75) vs decomposition",1.18895975,1.1875,0.003191900125702996,True
+exp_14,"case2 p=(0.25, 0.25, 0.25): MC Pi_S(2.5) vs decomposition",0.6260345,0.625,0.002180732189269803,True
+exp_14,"case2 p=(0.0, 0.0, 0.5): weights feasible (pattern law >= 0, polytope inequalities hold)",,,,True
+exp_14,"case2 p=(0.0, 0.0, 0.5): Pi_S(0.5) decomposition = pattern-law formula",2.0,2.0,1e-12,True
+exp_14,"case2 p=(0.0, 0.0, 0.5): Pi_S(1) decomposition = pattern-law formula",1.5,1.5,1e-12,True
+exp_14,"case2 p=(0.0, 0.0, 0.5): Pi_S(1.75) decomposition = pattern-law formula",1.125,1.125,1e-12,True
+exp_14,"case2 p=(0.0, 0.0, 0.5): Pi_S(2.5) decomposition = pattern-law formula",0.75,0.75,1e-12,True
+exp_14,"case2 p=(0.0, 0.0, 0.5): P(A = {1,2}) z-score",0.0,0.0,4.0,True
+exp_14,"case2 p=(0.0, 0.0, 0.5): P(A = {1,3}) z-score",0.0,0.0,4.0,True
+exp_14,"case2 p=(0.0, 0.0, 0.5): P(A = {2,3}) z-score",1.7859999999999543,0.0,4.0,True
+exp_14,"case2 p=(0.0, 0.0, 0.5): MC Pi_S(0.5) vs decomposition",1.997321,2.0,0.00599999043160437,True
+exp_14,"case2 p=(0.0, 0.0, 0.5): MC Pi_S(1) vs decomposition",1.497321,1.5,0.00599999043160437,True
+exp_14,"case2 p=(0.0, 0.0, 0.5): MC Pi_S(1.75) vs decomposition",1.12299075,1.125,0.004499992823953277,True
+exp_14,"case2 p=(0.0, 0.0, 0.5): MC Pi_S(2.5) vs decomposition",0.7486605,0.75,0.0029999952163021846,True
+exp_14,"case2 p=(0.2, 0.15, 0.15): weights feasible (pattern law >= 0, polytope inequalities hold)",,,,True
+exp_14,"case2 p=(0.2, 0.15, 0.15): Pi_S(0.5) decomposition = pattern-law formula",2.0,2.0,1e-12,True
+exp_14,"case2 p=(0.2, 0.15, 0.15): Pi_S(1) decomposition = pattern-law formula",1.5,1.5,1e-12,True
+exp_14,"case2 p=(0.2, 0.15, 0.15): Pi_S(1.75) decomposition = pattern-law formula",0.8625,0.8625,1e-12,True
+exp_14,"case2 p=(0.2, 0.15, 0.15): Pi_S(2.5) decomposition = pattern-law formula",0.39999999999999997,0.39999999999999997,1e-12,True
+exp_14,"case2 p=(0.2, 0.15, 0.15): P(A = {1,2}) z-score",0.23249999999995496,0.0,4.0,True
+exp_14,"case2 p=(0.2, 0.15, 0.15): P(A = {1,3}) z-score",1.5123024907502083,0.0,4.0,True
+exp_14,"case2 p=(0.2, 0.15, 0.15): P(A = {2,3}) z-score",1.0502100630210471,0.0,4.0,True
+exp_14,"case2 p=(0.2, 0.15, 0.15): MC Pi_S(0.5) vs decomposition",2.000464,2.0,0.003688745662503921,True
+exp_14,"case2 p=(0.2, 0.15, 0.15): MC Pi_S(1) vs decomposition",1.500464,1.5,0.003688745662503921,True
+exp_14,"case2 p=(0.2, 0.15, 0.15): MC Pi_S(1.75) vs decomposition",0.86284325,0.8625,0.003058996145958505,True
+exp_14,"case2 p=(0.2, 0.15, 0.15): MC Pi_S(2.5) vs decomposition",0.400339,0.39999999999999997,0.002060915079615322,True

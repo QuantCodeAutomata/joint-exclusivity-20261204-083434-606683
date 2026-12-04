@@ -1,0 +1,44 @@
+experiment,metric,value,target,tolerance,passed
+exp_9,Prop 4.1 Example 4.4: sum p_i,0.30000000000000004,0.3,1e-12,True
+exp_9,Prop 4.1 Example 4.4: criterion (sum p <= 1) agrees with LP feasibility,1.0,,,True
+exp_9,Prop 4.1 Example 4.4: admissibility = True,,,,True
+exp_9,Prop 4.1 Example 4.5: sum p_i,0.30000000000000004,0.3,1e-12,True
+exp_9,Prop 4.1 Example 4.5: criterion (sum p <= 1) agrees with LP feasibility,1.0,,,True
+exp_9,Prop 4.1 Example 4.5: admissibility = True,,,,True
+exp_9,Prop 4.1 violating: sum p_i,1.5,1.5,1e-12,True
+exp_9,Prop 4.1 violating: criterion (sum p <= 1) agrees with LP feasibility,0.0,,,True
+exp_9,Prop 4.1 violating: admissibility = False,,,,True
+exp_9,Ex 4.4 TME admissibility sum(1-alpha_i) + max(alpha_i - F_i(0)),0.7000000000000001,0.7,1e-12,True
+exp_9,Ex 4.4 TME admissible (<= 1),,,,True
+exp_9,Ex 4.4 marginals: min KS p-value (Bonferroni over lines),0.04620019893488381,,,True
+exp_9,Ex 4.4 max z of P(X_i = 0) vs 1/2,1.7139999999999933,0.0,4.5,True
+exp_9,Ex 4.4 max z of P(X_i > l) vs 0.1,2.6300000000000394,0.0,4.5,True
+exp_9,"Ex 4.4 max count of {X_i > l_i, X_j > 0}, i != j (TME)",0.0,0.0,0.0,True
+exp_9,Ex 4.4 no sum below the exceedance-free years reaches the 1% VaR,4.738925003437485,,,True
+exp_9,Ex 4.4 universal bound t = log 150: sum_i P(X_i > t),0.01000000000000001,0.01,1e-12,True
+exp_9,Ex 4.4 universal lower bound t + 1 (Section 4.1),6.010635294096255,6.01,0.006,True
+exp_9,Ex 4.4 TVaR_0.99 TME: quadrature of the S quantile,6.010635294096241,6.010635294096255,1e-08,True
+exp_9,Ex 4.4 TVaR_0.99 TME: Monte Carlo vs t + 1,5.999735329120666,6.010635294096255,0.06340330704016073,True
+exp_9,"Ex 4.4 TVaR_0.99 independence (compound Binomial(3,1/2))",7.733109164961792,7.73,0.006,True
+exp_9,Ex 4.4 TVaR_0.99 co-monotone 3(1 + log 50),14.736069016284434,14.74,0.006,True
+exp_9,"Ex 4.4 note: upper end of [6.01, 9.16] (from exp_12, not checked here)",9.16,,,
+exp_9,Ex 4.5 marginals Exp(1): min KS p-value (Bonferroni over lines),0.5749107996786205,,,True
+exp_9,"Ex 4.5 max count of {X_i > l, X_j > l}, i != j",0.0,0.0,0.0,True
+exp_9,Ex 4.5 max z of P(X_i > l) vs 0.1,1.2866666666667044,0.0,4.5,True
+exp_9,Ex 4.5 independence P(>= 2 severe): exact,0.028000000000000008,0.028,1e-12,True
+exp_9,Ex 4.5 independence P(>= 2 severe): Monte Carlo,0.7880090480743637,0.0,4.5,True
+exp_9,Ex 4.5 Spearman rho (exact),0.6179999999999999,0.618,0.006,True
+exp_9,Ex 4.5 Pearson (exact),0.21090020994684444,0.21,0.01,True
+exp_9,"Ex 4.5 Spearman rho (Monte Carlo, corr of F(X))",0.618589384729351,0.6179999999999999,0.0045,True
+exp_9,Ex 4.5 Pearson (Monte Carlo),0.21149472282901138,0.21090020994684444,0.009,True
+exp_9,Ex 4.5 TVaR_0.99 TME-above-l: exact quadrature,9.006367567650244,9.01,0.006,True
+exp_9,Ex 4.5 TVaR_0.99 TME-above-l: Monte Carlo vs exact,9.006738179583921,9.006367567650244,0.06245627116453664,True
+exp_9,"Ex 4.5 TVaR_0.99 independence Gamma(3,1)",9.638555235475993,9.64,0.006,True
+exp_9,Ex 4.5 TVaR_0.99 co-monotone 3(1 + log 100),16.81551055796427,16.82,0.006,True
+exp_9,"Prop 4.2 h=sqrt: max count of {h(X_i) > h(l), h(X_j) > h(l)}",0.0,0.0,0.0,True
+exp_9,Prop 4.2 h=sqrt: P(h(X_i) > h(l)) - P(X_i > l),0.0,0.0,0.0,True
+exp_9,Prop 4.2 h=sqrt: Spearman after remap - before,0.0,0.0,1e-12,True
+exp_9,"Prop 4.2 h=exp-1: max count of {h(X_i) > h(l), h(X_j) > h(l)}",0.0,0.0,0.0,True
+exp_9,Prop 4.2 h=exp-1: P(h(X_i) > h(l)) - P(X_i > l),0.0,0.0,0.0,True
+exp_9,Prop 4.2 h=exp-1: Spearman after remap - before,0.0,0.0,1e-12,True
+exp_9,"Prop 4.2: empirical Spearman (rank based, sub-sample) vs exact",0.6206187454572624,0.6179999999999999,0.010062305898749053,True

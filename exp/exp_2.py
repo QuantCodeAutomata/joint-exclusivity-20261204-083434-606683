@@ -111,12 +111,13 @@ def extension_criterion(x_je: np.ndarray, rng: np.random.Generator, rows: list[d
     add_flag(rows, EXP, "extension: independent control's margins are not JE-compatible", nu_c.min() < -1e-3, float(nu_c.min()))
 
 
-def run() -> pd.DataFrame:
+def run(n_paths: int | None = None) -> pd.DataFrame:
+    n_paths = config.N_PATHS if n_paths is None else n_paths
     rng = np.random.default_rng(config.SEED + 2)
     rows: list[dict] = []
     q = config.EXP2_Q
-    x_je = draw_wraparound(q, config.N_PATHS, rng, exp_severity())["X"]
-    x_ctl = draw_independent_indicators(q, config.N_PATHS, rng, exp_severity())["X"]
+    x_je = draw_wraparound(q, n_paths, rng, exp_severity())["X"]
+    x_ctl = draw_independent_indicators(q, n_paths, rng, exp_severity())["X"]
     add_check(rows, EXP, "tau", sum(q), 1.5, 1e-12)
     add_flag(rows, EXP, "JE vector: P(min X > 0) = 0", not np.any(np.all(x_je > 0, axis=1)))
     add_check(rows, EXP, "coefficients: number of proper subsets J", len(ie_coefficients(3)), 7, 0)

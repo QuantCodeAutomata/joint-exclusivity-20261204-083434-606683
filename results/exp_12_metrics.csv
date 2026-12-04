@@ -1,0 +1,123 @@
+experiment,metric,value,target,tolerance,passed
+exp_12,setting A: g non-decreasing on Lambda (min first difference >= 0),0.0005791098853099655,,,True
+exp_12,setting A: g concave on Lambda (max second difference <= 0),-7.034401054373252e-06,,,True
+exp_12,setting A: g' vs central finite difference of g,2.6712807077444722e-08,0.0,1e-05,True
+exp_12,setting A: g vs scipy.integrate.quad of the quantile function,9.228728892196614e-16,0.0,1e-09,True
+exp_12,setting B: g non-decreasing on Lambda (min first difference >= 0),0.0005791098853099585,,,True
+exp_12,setting B: g concave on Lambda (max second difference <= 0),-7.034401054463457e-06,,,True
+exp_12,setting B: g' vs central finite difference of g,2.6608723224796904e-08,0.0,1e-05,True
+exp_12,setting B: g vs scipy.integrate.quad of the quantile function,9.367506770274758e-16,0.0,1e-09,True
+exp_12,setting C: g non-decreasing on Lambda (min first difference >= 0),0.0005791098853099655,,,True
+exp_12,setting C: g concave on Lambda (max second difference <= 0),-7.034401054373252e-06,,,True
+exp_12,setting C: g' vs central finite difference of g,2.6712807077444722e-08,0.0,1e-05,True
+exp_12,setting C: g vs scipy.integrate.quad of the quantile function,9.228728892196614e-16,0.0,1e-09,True
+exp_12,hetero line 1: g non-decreasing on Lambda (min first difference >= 0),0.0005791098853099655,,,True
+exp_12,hetero line 1: g concave on Lambda (max second difference <= 0),-7.034401054373252e-06,,,True
+exp_12,hetero line 1: g' vs central finite difference of g,2.6712807077444722e-08,0.0,1e-05,True
+exp_12,hetero line 1: g vs scipy.integrate.quad of the quantile function,9.228728892196614e-16,0.0,1e-09,True
+exp_12,hetero line 2: g non-decreasing on Lambda (min first difference >= 0),0.0005234019763066255,,,True
+exp_12,hetero line 2: g concave on Lambda (max second difference <= 0),-7.189776470829801e-06,,,True
+exp_12,hetero line 2: g' vs central finite difference of g,2.671198195969282e-08,0.0,1e-05,True
+exp_12,hetero line 2: g vs scipy.integrate.quad of the quantile function,9.367506770274758e-16,0.0,1e-09,True
+exp_12,hetero line 3: g non-decreasing on Lambda (min first difference >= 0),0.0004061348111913665,,,True
+exp_12,hetero line 3: g concave on Lambda (max second difference <= 0),-7.654745237478666e-06,,,True
+exp_12,hetero line 3: g' vs central finite difference of g,2.6890328186368606e-08,0.0,1e-05,True
+exp_12,hetero line 3: g vs scipy.integrate.quad of the quantile function,9.298117831235686e-16,0.0,1e-09,True
+exp_12,A total c=5: |W water-filling - W cvxpy|,1.1040917513582826e-08,0.0,1e-06,True
+exp_12,A total c=5: lambda feasible and budget respected,0.0,,,True
+exp_12,A total c=5: KKT sign conditions at the bounds of Lambda,,,,True
+exp_12,A total c=4: |W water-filling - W cvxpy|,1.357328578421857e-07,0.0,1e-06,True
+exp_12,A total c=4: lambda feasible and budget respected,1.3877787807814457e-16,,,True
+exp_12,A total c=4: marginal gains equal on lines inside Lambda,0.0,0.0,1e-07,True
+exp_12,A total c=4: KKT sign conditions at the bounds of Lambda,,,,True
+exp_12,A total c=3: |W water-filling - W cvxpy|,1.2903061374913705e-07,0.0,1e-06,True
+exp_12,A total c=3: lambda feasible and budget respected,1.3530843112619095e-16,,,True
+exp_12,A total c=3: marginal gains equal on lines inside Lambda,0.0,0.0,1e-07,True
+exp_12,A total c=3: KKT sign conditions at the bounds of Lambda,,,,True
+exp_12,A total c=2: |W water-filling - W cvxpy|,1.6791175738717357e-07,0.0,1e-06,True
+exp_12,A total c=2: lambda feasible and budget respected,-1.5612511283791264e-16,,,True
+exp_12,A total c=2: marginal gains equal on lines inside Lambda,0.0,0.0,1e-07,True
+exp_12,A total c=2: KKT sign conditions at the bounds of Lambda,,,,True
+exp_12,A total c=1: |W water-filling - W cvxpy|,2.2393806986542586e-07,0.0,1e-06,True
+exp_12,A total c=1: lambda feasible and budget respected,1.249000902703301e-16,,,True
+exp_12,A total c=1: marginal gains equal on lines inside Lambda,0.0,0.0,1e-07,True
+exp_12,A total c=1: KKT sign conditions at the bounds of Lambda,,,,True
+exp_12,Table 3 total c=5: W_c,28.025850929940447,28.03,0.006,True
+exp_12,"Table 3 total c=5: lambda_i = min(p, (1-alpha)c/n)",0.010000000000000009,0.010000000000000009,1e-12,True
+exp_12,Table 3 excess c=5: closed form vs worst-case programme,16.512925464970223,16.512925464970223,1e-09,True
+exp_12,Table 3 excess c=5: W_c,16.512925464970223,16.51,0.006,True
+exp_12,Table 3 total c=4: W_c,25.60590605009806,25.61,0.006,True
+exp_12,"Table 3 total c=4: lambda_i = min(p, (1-alpha)c/n)",0.008000000000000035,0.008000000000000007,1e-12,True
+exp_12,Table 3 excess c=4: closed form vs worst-case programme,14.102914577233019,14.102914577233019,1e-09,True
+exp_12,Table 3 excess c=4: W_c,14.102914577233019,14.1,0.006,True
+exp_12,Table 3 total c=3: W_c,22.9136805312797,22.91,0.006,True
+exp_12,"Table 3 total c=3: lambda_i = min(p, (1-alpha)c/n)",0.006000000000000032,0.006000000000000005,1e-12,True
+exp_12,Table 3 excess c=3: closed form vs worst-case programme,11.440232150280107,11.440232150280105,1e-09,True
+exp_12,Table 3 excess c=3: W_c,11.440232150280107,11.44,0.006,True
+exp_12,Table 3 total c=2: W_c,19.862424984135885,19.86,0.006,True
+exp_12,"Table 3 total c=2: lambda_i = min(p, (1-alpha)c/n)",0.003999999999999972,0.0040000000000000036,1e-12,True
+exp_12,Table 3 excess c=2: closed form vs worst-case programme,8.437751649736398,8.437751649736398,1e-09,True
+exp_12,Table 3 excess c=2: W_c,8.437751649736398,8.44,0.006,True
+exp_12,Table 3 total c=1: W_c,16.26905224904744,16.27,0.006,True
+exp_12,"Table 3 total c=1: lambda_i = min(p, (1-alpha)c/n)",0.002000000000000027,0.0020000000000000018,1e-12,True
+exp_12,Table 3 excess c=1: closed form vs worst-case programme,4.912023005428145,4.912023005428145,1e-09,True
+exp_12,Table 3 excess c=1: W_c,4.912023005428145,4.91,0.006,True
+exp_12,"Table 3 total: independence TVaR_0.99 (Gamma(5,1) exact)",13.000544913679,13.0,0.006,True
+exp_12,"Table 3 total: Gamma(5,1) TVaR vs direct formula",13.000544913679,13.000544913678993,1e-09,True
+exp_12,Table 3 total: comonotone = 5 (1 + log 100),28.025850929940447,28.025850929940454,1e-12,True
+exp_12,Table 3 total: W_5 = comonotone,28.025850929940447,28.025850929940447,1e-09,True
+exp_12,"Table 3 excess: independence benchmark (compound Binomial(5, 0.1) of Exp(1))",5.616826355289933,5.62,0.006,True
+exp_12,increasing returns: W_5 - W_4,2.4199448798423866,2.4200000000000017,0.011,True
+exp_12,increasing returns: W_4 - W_3,2.6922255188183613,2.6999999999999993,0.011,True
+exp_12,increasing returns: W_3 - W_2,3.051255547143814,3.0500000000000007,0.011,True
+exp_12,increasing returns: W_2 - W_1,3.593372735088444,3.59,0.011,True
+exp_12,increasing returns: successive differences increase as the cap tightens (W_c concave in c),1.1734278552460573,,,True
+exp_12,Example 4.13: share of the gap closed by c = 1,0.7824665047200349,0.78,0.01,True
+exp_12,hetero c=0.5: |W water-filling - W cvxpy|,1.8236385912473452e-07,0.0,1e-06,True
+exp_12,hetero c=0.5: lambda feasible and budget respected,2.6020852139652106e-18,,,True
+exp_12,hetero c=0.5: marginal gains equal on lines inside Lambda,3.197442310920451e-14,0.0,1e-07,True
+exp_12,hetero c=0.5: KKT sign conditions at the bounds of Lambda,,,,True
+exp_12,hetero c=1: |W water-filling - W cvxpy|,6.142281350207668e-08,0.0,1e-06,True
+exp_12,hetero c=1: lambda feasible and budget respected,-1.734723475976807e-17,,,True
+exp_12,hetero c=1: marginal gains equal on lines inside Lambda,8.881784197001252e-15,0.0,1e-07,True
+exp_12,hetero c=1: KKT sign conditions at the bounds of Lambda,,,,True
+exp_12,hetero c=1.5: |W water-filling - W cvxpy|,7.96951162840287e-08,0.0,1e-06,True
+exp_12,hetero c=1.5: lambda feasible and budget respected,-4.683753385137379e-17,,,True
+exp_12,hetero c=1.5: marginal gains equal on lines inside Lambda,8.881784197001252e-15,0.0,1e-07,True
+exp_12,hetero c=1.5: KKT sign conditions at the bounds of Lambda,,,,True
+exp_12,hetero c=2: |W water-filling - W cvxpy|,9.490266350553611e-08,0.0,1e-06,True
+exp_12,hetero c=2: lambda feasible and budget respected,1.0755285551056204e-16,,,True
+exp_12,hetero c=2: marginal gains equal on lines inside Lambda,1.5987211554602254e-14,0.0,1e-07,True
+exp_12,hetero c=2: KKT sign conditions at the bounds of Lambda,,,,True
+exp_12,hetero c=1: optimal lambda_i not all equal,0.001923076923076898,,,True
+exp_12,hetero c=1: sum lambda = c (1-alpha),0.009999999999999992,0.010000000000000009,1e-12,True
+exp_12,hetero c=0.5: W_c not beaten by 2000 random feasible lambda,5.343571652360879e-05,,,True
+exp_12,hetero c=1: W_c not beaten by 2000 random feasible lambda,0.00010900614389264263,,,True
+exp_12,hetero c=1.5: W_c not beaten by 2000 random feasible lambda,0.0003957326064050193,,,True
+exp_12,hetero c=2: W_c not beaten by 2000 random feasible lambda,0.0005385238698725203,,,True
+exp_12,B (Ex. 4.4) c=1: |W water-filling - W cvxpy|,1.5653399820791947e-07,0.0,1e-06,True
+exp_12,B (Ex. 4.4) c=1: lambda feasible and budget respected,-7.112366251504909e-17,,,True
+exp_12,B (Ex. 4.4) c=1: marginal gains equal on lines inside Lambda,0.0,0.0,1e-07,True
+exp_12,B (Ex. 4.4) c=1: KKT sign conditions at the bounds of Lambda,,,,True
+exp_12,B (Ex. 4.4) c=2: |W water-filling - W cvxpy|,1.4517824453719186e-07,0.0,1e-06,True
+exp_12,B (Ex. 4.4) c=2: lambda feasible and budget respected,4.163336342344337e-17,,,True
+exp_12,B (Ex. 4.4) c=2: marginal gains equal on lines inside Lambda,0.0,0.0,1e-07,True
+exp_12,B (Ex. 4.4) c=2: KKT sign conditions at the bounds of Lambda,,,,True
+exp_12,B (Ex. 4.4) c=3: |W water-filling - W cvxpy|,1.5201672809439515e-08,0.0,1e-06,True
+exp_12,B (Ex. 4.4) c=3: lambda feasible and budget respected,0.0,,,True
+exp_12,B (Ex. 4.4) c=3: KKT sign conditions at the bounds of Lambda,,,,True
+exp_12,Example 4.4: W_1,9.164278442562136,9.16,0.006,True
+exp_12,Example 4.4: W_2,12.22792963199403,12.23,0.006,True
+exp_12,Example 4.4: W_3,14.736069016284434,14.74,0.006,True
+exp_12,Example 4.4: W_3 = comonotone,14.736069016284434,14.736069016284434,1e-09,True
+exp_12,C (Ex. 4.5) c=1: |W water-filling - W cvxpy|,1.565338916265091e-07,0.0,1e-06,True
+exp_12,C (Ex. 4.5) c=1: lambda feasible and budget respected,7.112366251504909e-17,,,True
+exp_12,C (Ex. 4.5) c=1: marginal gains equal on lines inside Lambda,0.0,0.0,1e-07,True
+exp_12,C (Ex. 4.5) c=1: KKT sign conditions at the bounds of Lambda,,,,True
+exp_12,Example 4.5: W_1,11.24371998424208,11.24,0.006,True
+exp_12,Example 4.5 construction: exact TVaR_0.99 (quadrature) vs 9.01,9.006367567650322,9.01,0.006,True
+exp_12,Example 4.5 construction: MC TVaR vs exact,8.999963026181266,9.006367567650322,0.05672946184362024,True
+exp_12,Example 4.5: W_1 >= TVaR of the explicit construction,2.237352416591758,,,True
+exp_12,Example 4.4 TME construction: exact TVaR = 1 + log 150 vs 6.01,6.0106352940962555,6.01,0.006,True
+exp_12,Example 4.4 TME construction: MC TVaR vs exact,6.005862368191503,6.0106352940962555,0.055124604252622784,True
+exp_12,Example 4.4: TME TVaR <= W_1,3.1536431484658802,,,True

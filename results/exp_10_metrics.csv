@@ -1,0 +1,34 @@
+experiment,metric,value,target,tolerance,passed
+exp_10,Table 2 wrap_around: Var,1.75,1.75,0.006,True
+exp_10,Table 2 wrap_around: TVaR_0.99,7.1153969644476005,7.12,0.006,True
+exp_10,wrap_around: mean = tau,1.5,1.5,1e-12,True
+exp_10,Table 2 independent: Var,2.7749999999999986,2.78,0.006,True
+exp_10,Table 2 independent: TVaR_0.99,8.55409053451149,8.55,0.006,True
+exp_10,independent: mean = tau,1.4999999999999984,1.5,1e-12,True
+exp_10,Table 2 most_dangerous_3_exclusive: Var,2.25,2.25,0.006,True
+exp_10,Table 2 most_dangerous_3_exclusive: TVaR_0.99,7.44308303441197,7.44,0.006,True
+exp_10,most_dangerous_3_exclusive: mean = tau,1.5,1.5,1e-12,True
+exp_10,Table 2 most_dangerous_JE: Var,12.75,12.75,0.006,True
+exp_10,Table 2 most_dangerous_JE: TVaR_0.99,15.929191900994272,15.93,0.006,True
+exp_10,most_dangerous_JE: mean = tau,1.5,1.5,1e-12,True
+exp_10,Table 2 comonotone: Var,14.25,14.25,0.006,True
+exp_10,Table 2 comonotone: TVaR_0.99,17.05020592763474,17.05,0.006,True
+exp_10,comonotone: mean = tau,1.5,1.5,1e-12,True
+exp_10,Example 4.11: wrap-around TVaR improvement over independence,0.1681877885509252,0.167,0.005,True
+exp_10,Independent Var exact 10 q (2 - q) = 2.775 (Table 2 quotes 2.78),2.7749999999999986,2.775,1e-12,True
+exp_10,"Exact pattern law of X*: Pi_S(d) equals the wrap_around mixture, max abs error",0.0,0.0,1e-12,True
+exp_10,"Exact pattern law of X#: Pi_S(d) equals the most_dangerous_3_exclusive mixture, max abs error",2.220446049250313e-16,0.0,1e-12,True
+exp_10,"Eq (4.4): Pi_{S*}(d) closed form vs Gamma-mixture formula, max abs error",1.6653345369377348e-16,0.0,1e-12,True
+exp_10,Pi_{S*}(0) = tau = 1.5,1.5,1.5,1e-12,True
+exp_10,Wrap-around MC: max z of Pi_{S*}(d) on the d grid,0.7077232282999888,0.0,4.5,True
+exp_10,Wrap-around MC: Var(S*),1.7490052608029343,1.75,0.018926506386108176,True
+exp_10,Wrap-around MC: TVaR_0.99(S*),7.111421680835352,7.1153969644476005,0.07153406996891172,True
+exp_10,Eq (4.5): Pi_S* <= Pi_S <= 0.75 Pi_Gamma(2) on the grid for 20 random 3-exclusive laws,-4.440892098500626e-16,,,True
+exp_10,Eq (4.5): min over laws and d of Pi_S - Pi_S*,-2.220446049250313e-16,,,True
+exp_10,Eq (4.5): min over laws and d of 0.75 Pi_Gamma(2) - Pi_S,-4.440892098500626e-16,,,True
+exp_10,Equality at d = 0: max |Pi_S(0) - 1.5| over random laws,4.440892098500626e-16,0.0,1e-12,True
+exp_10,Random laws MC: max z of Pi_S(d) vs exact size-mixture,2.923026030590227,0.0,4.5,True
+exp_10,Upper bound at d = 0: 0.75 Pi_Gamma(2)(0),1.5,1.5,1e-12,True
+exp_10,Sharp X# (MC): max z of Pi_S(d) vs 0.75 Pi_Gamma(2),0.9353339055223364,0.0,4.5,True
+exp_10,Sharp X# (MC): Var(S),2.2502823724608687,2.25,0.021450462435079688,True
+exp_10,Sharp X# (MC): TVaR_0.99(S),7.458775726245809,7.44308303441197,0.07239948608810873,True

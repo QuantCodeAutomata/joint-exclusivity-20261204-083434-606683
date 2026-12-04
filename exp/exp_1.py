@@ -22,7 +22,7 @@ def convex_values(k: np.ndarray) -> dict[str, float]:
             "(k-2)+": float(np.mean(np.maximum(k - 2, 0)))}
 
 
-def run_config(name: str, q: list[float], rng: np.random.Generator, rows: list[dict]) -> None:
+def run_config(name: str, q: list[float], rng: np.random.Generator, rows: list[dict], n_paths: int) -> None:
     """All checks of one parameter set."""
     n, tau = len(q), tau_of(q)
     lo, hi = floor_tau(tau), ceil_tau(tau)
@@ -35,11 +35,11 @@ def run_config(name: str, q: list[float], rng: np.random.Generator, rows: list[d
         add_check(rows, EXP, f"{name}: Lebesgue measure of kappa={k}", exact.get(k, 0.0), pk, 1e-12)
     add_flag(rows, EXP, f"{name}: kappa supported on {{floor, ceil}}", set(exact) <= {lo, hi})
 
-    draw = draw_wraparound(q, config.N_PATHS, rng, exp_severity())
+    draw = draw_wraparound(q, n_paths, rng, exp_severity())
     x, mask = draw["X"], draw["mask"]
     kappa = (x > 0).sum(axis=1)
     for i in range(n):
-        add_check(rows, EXP, f"{name}: arc length {i + 1}", float(mask[:, i].mean()), q[i], 4 * np.sqrt(q[i] * (1 - q[i]) / config.N_PATHS) + 1e-4)
+        add_check(rows, EXP, f"{name}: arc length {i + 1}", float(mask[:, i].mean()), q[i], 4 * np.sqrt(q[i] * (1 - q[i]) / n_paths) + 1e-4)
     if tau <= n - 1:
         ks_p = []
         for i in range(n):
@@ -53,8 +53,8 @@ def run_config(name: str, q: list[float], rng: np.random.Generator, rows: list[d
             add_check(rows, EXP, f"{name}: P(kappa*={k})", float(np.mean(kappa == k)), pk, 4e-3)
         add_check(rows, EXP, f"{name}: Var(kappa*)", float(kappa.var()), minimal_claim_count_variance(tau), 4e-3)
         competitors = {
-            "independent": draw_independent_indicators(q, config.N_PATHS, rng, exp_severity())["mask"].sum(axis=1),
-            "comonotone": draw_comonotone_indicators(q, config.N_PATHS, rng, exp_severity())["mask"].sum(axis=1),
+            "independent": draw_independent_indicators(q, n_paths, rng, exp_severity())["mask"].sum(axis=1),
+            "comonotone": draw_comonotone_indicators(q, n_paths, rng, exp_severity())["mask"].sum(axis=1),
         }
         base = convex_values(kappa)
         for cname, ck in competitors.items():
@@ -82,11 +82,12 @@ def admissible_common_q(rows: list[dict]) -> None:
         add_check(rows, EXP, f"n={n}: max common q for ME", 1 / n)
 
 
-def run() -> pd.DataFrame:
+def run(n_paths: int | None = None) -> pd.DataFrame:
+    n_paths = config.N_PATHS if n_paths is None else n_paths
     rng = np.random.default_rng(config.SEED)
     rows: list[dict] = []
     for name, q in config.EXP1_CONFIGS.items():
-        run_config(name, q, rng, rows)
+        run_config(name, q, rng, rows, n_paths)
     admissible_common_q(rows)
     df = save_rows(EXP, rows)
     print(EXP, summarize(df))

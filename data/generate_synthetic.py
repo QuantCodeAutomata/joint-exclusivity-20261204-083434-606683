@@ -77,14 +77,6 @@ def draw_comonotone_indicators(q: Sequence[float], n_paths: int, rng: np.random.
     return {"X": draw_from_masks(mask, severities, rng), "mask": mask}
 
 
-def draw_sharp(q: Sequence[float], m: int, n_paths: int, rng: np.random.Generator, severities) -> dict:
-    """Most concentrated m-exclusive vector X# (Proposition 3.17): arcs q_i on a circle of length tau/(m-1)."""
-    omega = sharp_circle_length(q, m)
-    theta = rng.random(n_paths) * omega
-    mask = arc_membership(theta, q, omega)
-    return {"X": draw_from_masks(mask, severities, rng), "theta": theta, "mask": mask}
-
-
 def draw_from_pattern_law(patterns: Sequence[Pattern], probs: Sequence[float], n_paths: int, rng: np.random.Generator, severities) -> dict:
     """Draw a pattern from the law ``probs`` and attach independent zero-truncated severities."""
     n = 1 + max((max(p) for p in patterns if p), default=0)
