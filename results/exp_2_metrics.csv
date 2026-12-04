@@ -1,0 +1,170 @@
+experiment,metric,value,target,tolerance,passed
+exp_2,tau,1.5,1.5,1e-12,True
+exp_2,JE vector: P(min X > 0) = 0,,,,True
+exp_2,coefficients: number of proper subsets J,7.0,7.0,0.0,True
+exp_2,"JE: CDF at x=(0.5, 1.0, 2.0) |lhs - rhs|",1.1102230246251565e-16,0.0,1e-09,True
+exp_2,"JE: CDF at x=(0.5, 1.0, 2.0) relative error",2.329699643743299e-16,0.0,0.01,True
+exp_2,"JE: CDF at x=(1.0, 1.0, 1.0) |lhs - rhs|",1.1102230246251565e-16,0.0,1e-09,True
+exp_2,"JE: CDF at x=(1.0, 1.0, 1.0) relative error",2.1534145608016784e-16,0.0,0.01,True
+exp_2,"JE: CDF at x=(2.0, 0.5, 3.0) |lhs - rhs|",0.0,0.0,1e-09,True
+exp_2,"JE: CDF at x=(2.0, 0.5, 3.0) relative error",0.0,0.0,0.01,True
+exp_2,"JE: CDF at x=(5.0, 5.0, 5.0) |lhs - rhs|",1.1102230246251565e-16,0.0,1e-09,True
+exp_2,"JE: CDF at x=(5.0, 5.0, 5.0) relative error",1.1216050729049966e-16,0.0,0.01,True
+exp_2,"JE: CDF at x=(0.0, 1.0, 0.5) |lhs - rhs|",0.0,0.0,1e-09,True
+exp_2,"JE: CDF at x=(0.0, 1.0, 0.5) relative error",0.0,0.0,0.01,True
+exp_2,"JE: CF at t=(1.0, -2.0, 0.5) |lhs - rhs|",2.1677797545656835e-16,0.0,1e-09,True
+exp_2,"JE: CF at t=(1.0, -2.0, 0.5) relative error",1.0271360092969895e-15,0.0,0.01,True
+exp_2,"JE: CF at t=(3.0, 3.0, -4.0) |lhs - rhs|",2.9504581591051765e-16,0.0,1e-09,True
+exp_2,"JE: CF at t=(3.0, 3.0, -4.0) relative error",1.7317017500535504e-15,0.0,0.01,True
+exp_2,"JE: CF at t=(0.5, 0.5, 0.5) |lhs - rhs|",3.1401849173675503e-16,0.0,1e-09,True
+exp_2,"JE: CF at t=(0.5, 0.5, 0.5) relative error",3.8085848660659867e-16,0.0,0.01,True
+exp_2,"JE: LST at s=(1.0, 1.0, 1.0) |lhs - rhs|",2.220446049250313e-16,0.0,1e-09,True
+exp_2,"JE: LST at s=(1.0, 1.0, 1.0) relative error",5.928983919105089e-16,0.0,0.01,True
+exp_2,"JE: LST at s=(0.5, 2.0, 4.0) |lhs - rhs|",5.551115123125783e-16,0.0,1e-09,True
+exp_2,"JE: LST at s=(0.5, 2.0, 4.0) relative error",2.2965058474433218e-15,0.0,0.01,True
+exp_2,"JE: LST at s=(5.0, 5.0, 5.0) |lhs - rhs|",9.71445146547012e-17,0.0,1e-09,True
+exp_2,"JE: LST at s=(5.0, 5.0, 5.0) relative error",1.003281253054719e-15,0.0,0.01,True
+exp_2,JE: aggregate tail P(S>z) z=0.0 |lhs - rhs|,0.0,0.0,1e-09,True
+exp_2,JE: aggregate tail P(S>z) z=0.0 relative error,0.0,0.0,0.01,True
+exp_2,JE: aggregate stop-loss Pi_S(d) d=0.0 |lhs - rhs|,4.440892098500626e-16,0.0,1e-09,True
+exp_2,JE: aggregate stop-loss Pi_S(d) d=0.0 relative error,2.9572025513702514e-16,0.0,0.01,True
+exp_2,JE: aggregate tail P(S>z) z=0.5 |lhs - rhs|,1.1102230246251565e-16,0.0,1e-09,True
+exp_2,JE: aggregate tail P(S>z) z=0.5 relative error,1.463606398795017e-16,0.0,0.01,True
+exp_2,JE: aggregate stop-loss Pi_S(d) d=0.5 |lhs - rhs|,0.0,0.0,1e-09,True
+exp_2,JE: aggregate stop-loss Pi_S(d) d=0.5 relative error,0.0,0.0,0.01,True
+exp_2,JE: aggregate tail P(S>z) z=1.0 |lhs - rhs|,0.0,0.0,1e-09,True
+exp_2,JE: aggregate tail P(S>z) z=1.0 relative error,0.0,0.0,0.01,True
+exp_2,JE: aggregate stop-loss Pi_S(d) d=1.0 |lhs - rhs|,0.0,0.0,1e-09,True
+exp_2,JE: aggregate stop-loss Pi_S(d) d=1.0 relative error,0.0,0.0,0.01,True
+exp_2,JE: aggregate tail P(S>z) z=2.0 |lhs - rhs|,0.0,0.0,1e-09,True
+exp_2,JE: aggregate tail P(S>z) z=2.0 relative error,0.0,0.0,0.01,True
+exp_2,JE: aggregate stop-loss Pi_S(d) d=2.0 |lhs - rhs|,1.6653345369377348e-16,0.0,1e-09,True
+exp_2,JE: aggregate stop-loss Pi_S(d) d=2.0 relative error,4.913530984845227e-16,0.0,0.01,True
+exp_2,JE: aggregate tail P(S>z) z=4.0 |lhs - rhs|,0.0,0.0,1e-09,True
+exp_2,JE: aggregate tail P(S>z) z=4.0 relative error,0.0,0.0,0.01,True
+exp_2,JE: aggregate stop-loss Pi_S(d) d=4.0 |lhs - rhs|,4.163336342344337e-17,0.0,1e-09,True
+exp_2,JE: aggregate stop-loss Pi_S(d) d=4.0 relative error,6.498411261172037e-16,0.0,0.01,True
+exp_2,JE: aggregate tail P(S>z) z=6.0 |lhs - rhs|,0.0,0.0,1e-09,True
+exp_2,JE: aggregate tail P(S>z) z=6.0 relative error,0.0,0.0,0.01,True
+exp_2,JE: aggregate stop-loss Pi_S(d) d=6.0 |lhs - rhs|,1.734723475976807e-18,0.0,1e-09,True
+exp_2,JE: aggregate stop-loss Pi_S(d) d=6.0 relative error,1.5530399231049668e-16,0.0,0.01,True
+exp_2,JE: aggregate tail P(S>z) z=8.0 |lhs - rhs|,2.168404344971009e-19,0.0,1e-09,True
+exp_2,JE: aggregate tail P(S>z) z=8.0 relative error,1.303127611160462e-16,0.0,0.01,True
+exp_2,JE: aggregate stop-loss Pi_S(d) d=8.0 |lhs - rhs|,4.336808689942018e-19,0.0,1e-09,True
+exp_2,JE: aggregate stop-loss Pi_S(d) d=8.0 relative error,2.397440196509798e-16,0.0,0.01,True
+exp_2,JE: aggregate LST s=0.25 |lhs - rhs|,1.1102230246251565e-16,0.0,1e-09,True
+exp_2,JE: aggregate LST s=0.25 relative error,1.5426100118255494e-16,0.0,0.01,True
+exp_2,JE: aggregate LST s=0.5 |lhs - rhs|,9.992007221626409e-16,0.0,1e-09,True
+exp_2,JE: aggregate LST s=0.5 relative error,1.799932975727012e-15,0.0,0.01,True
+exp_2,JE: aggregate LST s=1.0 |lhs - rhs|,2.220446049250313e-16,0.0,1e-09,True
+exp_2,JE: aggregate LST s=1.0 relative error,5.928983919105089e-16,0.0,0.01,True
+exp_2,JE: aggregate LST s=2.0 |lhs - rhs|,2.7755575615628914e-16,0.0,1e-09,True
+exp_2,JE: aggregate LST s=2.0 relative error,1.2517054591972676e-15,0.0,0.01,True
+exp_2,JE: aggregate LST s=5.0 |lhs - rhs|,9.71445146547012e-17,0.0,1e-09,True
+exp_2,JE: aggregate LST s=5.0 relative error,1.003281253054719e-15,0.0,0.01,True
+exp_2,JE: LST single-point test is zero at every s,5.551115123125783e-16,,,True
+exp_2,JE: P(min X > 0),0.0,,,
+exp_2,JE: (2.7) lhs at min s=1.0,2.220446049250313e-16,-0.0,1e-09,True
+exp_2,JE: (2.7) lhs at min s=3.0,2.7755575615628914e-17,-0.0,1e-09,True
+exp_2,JE: (2.7) lhs at min s=10.0,-9.71445146547012e-17,-0.0,1e-09,True
+exp_2,JE: (2.7) lhs at min s=30.0,-3.157196726277789e-16,-0.0,1e-09,True
+exp_2,JE: (2.7) lhs at min s=100.0,4.336808689942018e-17,-0.0,1e-09,True
+exp_2,JE: (2.7) approaches (-1)^n P(min X>0) monotonically as min s grows,4.336808689942018e-17,,,True
+exp_2,JE: (2.7) within 5% of (-1)^n P(min X>0) at min s=100.0,4.336808689942018e-17,,,True
+exp_2,JE: Pi_S(d=0.0) vs pairs - singles,1.5017206367696698,1.50172063676967,1e-09,True
+exp_2,JE: Pi_S(d=0.5) vs pairs - singles,1.0628873631301163,1.0628873631301163,1e-09,True
+exp_2,JE: Pi_S(d=1.0) vs pairs - singles,0.7369961947308549,0.736996194730855,1e-09,True
+exp_2,JE: Pi_S(d=2.0) vs pairs - singles,0.338928266062454,0.33892826606245424,1e-09,True
+exp_2,JE: Pi_S(d=4.0) vs pairs - singles,0.06406698768390119,0.06406698768390115,1e-09,True
+exp_2,JE: Pi_S(d=6.0) vs pairs - singles,0.01116985758169438,0.011169857581694382,1e-09,True
+exp_2,JE: Pi_S(d=8.0) vs pairs - singles,0.0018089330012300453,0.0018089330012300458,1e-09,True
+exp_2,JE: P(S>0.0) vs pairs - singles,1.0,1.0,1e-09,True
+exp_2,JE: P(S>0.5) vs pairs - singles,0.758553,0.758553,1e-09,True
+exp_2,JE: P(S>1.0) vs pairs - singles,0.551906,0.551906,1e-09,True
+exp_2,JE: P(S>2.0) vs pairs - singles,0.271296,0.271296,1e-09,True
+exp_2,JE: P(S>4.0) vs pairs - singles,0.055019,0.055019000000000005,1e-09,True
+exp_2,JE: P(S>6.0) vs pairs - singles,0.009925,0.009925,1e-09,True
+exp_2,JE: P(S>8.0) vs pairs - singles,0.001664,0.0016640000000000001,1e-09,True
+exp_2,"control: CDF at x=(0.5, 1.0, 2.0) |lhs - rhs|",0.00364999999999982,,,
+exp_2,"control: CDF at x=(0.5, 1.0, 2.0) |gap - E[Delta g 1{min>0}]|",1.7997756063259374e-16,0.0,1e-09,True
+exp_2,"control: CDF at x=(1.0, 1.0, 1.0) |lhs - rhs|",0.005997999999999948,,,
+exp_2,"control: CDF at x=(1.0, 1.0, 1.0) |gap - E[Delta g 1{min>0}]|",5.204170427930421e-17,0.0,1e-09,True
+exp_2,"control: CDF at x=(2.0, 0.5, 3.0) |lhs - rhs|",0.0004979999999998874,,,
+exp_2,"control: CDF at x=(2.0, 0.5, 3.0) |gap - E[Delta g 1{min>0}]|",1.1254018550399536e-16,0.0,1e-09,True
+exp_2,"control: CDF at x=(5.0, 5.0, 5.0) |lhs - rhs|",1.0000000000287557e-06,,,
+exp_2,"control: CDF at x=(5.0, 5.0, 5.0) |gap - E[Delta g 1{min>0}]|",2.875570976809943e-17,0.0,1e-09,True
+exp_2,"control: CDF at x=(0.0, 1.0, 0.5) |lhs - rhs|",0.026998000000000133,,,
+exp_2,"control: CDF at x=(0.0, 1.0, 0.5) |gap - E[Delta g 1{min>0}]|",1.3183898417423734e-16,0.0,1e-09,True
+exp_2,"control: CF at t=(1.0, -2.0, 0.5) |lhs - rhs|",0.03428906515661343,,,
+exp_2,"control: CF at t=(1.0, -2.0, 0.5) |gap - E[Delta g 1{min>0}]|",8.072416918121894e-16,0.0,1e-09,True
+exp_2,"control: CF at t=(3.0, 3.0, -4.0) |lhs - rhs|",0.10492736819875526,,,
+exp_2,"control: CF at t=(3.0, 3.0, -4.0) |gap - E[Delta g 1{min>0}]|",5.971078470047828e-16,0.0,1e-09,True
+exp_2,"control: CF at t=(0.5, 0.5, 0.5) |lhs - rhs|",0.010771839085675538,,,
+exp_2,"control: CF at t=(0.5, 0.5, 0.5) |gap - E[Delta g 1{min>0}]|",3.309871598624495e-16,0.0,1e-09,True
+exp_2,"control: LST at s=(1.0, 1.0, 1.0) |lhs - rhs|",0.015086422865355775,,,
+exp_2,"control: LST at s=(1.0, 1.0, 1.0) |gap - E[Delta g 1{min>0}]|",2.255140518769849e-16,0.0,1e-09,True
+exp_2,"control: LST at s=(0.5, 2.0, 4.0) |lhs - rhs|",0.02145682420366768,,,
+exp_2,"control: LST at s=(0.5, 2.0, 4.0) |gap - E[Delta g 1{min>0}]|",6.765421556309548e-16,0.0,1e-09,True
+exp_2,"control: LST at s=(5.0, 5.0, 5.0) |lhs - rhs|",0.06972110548249905,,,
+exp_2,"control: LST at s=(5.0, 5.0, 5.0) |gap - E[Delta g 1{min>0}]|",3.469446951953614e-16,0.0,1e-09,True
+exp_2,control: aggregate tail P(S>z) z=0.0 |lhs - rhs|,0.12012299999999987,,,
+exp_2,control: aggregate tail P(S>z) z=0.0 |gap - E[Delta g 1{min>0}]|,1.249000902703301e-16,0.0,1e-09,True
+exp_2,control: aggregate stop-loss Pi_S(d) d=0.0 |lhs - rhs|,0.0,,,
+exp_2,control: aggregate stop-loss Pi_S(d) d=0.0 |gap - E[Delta g 1{min>0}]|,5.82076609134674e-17,0.0,1e-09,True
+exp_2,control: aggregate tail P(S>z) z=0.5 |lhs - rhs|,0.00937599999999994,,,
+exp_2,control: aggregate tail P(S>z) z=0.5 |gap - E[Delta g 1{min>0}]|,6.071532165918825e-17,0.0,1e-09,True
+exp_2,control: aggregate stop-loss Pi_S(d) d=0.5 |lhs - rhs|,0.02744783309601395,,,
+exp_2,control: aggregate stop-loss Pi_S(d) d=0.5 |gap - E[Delta g 1{min>0}]|,2.42861286636753e-17,0.0,1e-09,True
+exp_2,control: aggregate tail P(S>z) z=1.0 |lhs - rhs|,0.022255999999999942,,,
+exp_2,control: aggregate tail P(S>z) z=1.0 |gap - E[Delta g 1{min>0}]|,5.898059818321144e-17,0.0,1e-09,True
+exp_2,control: aggregate stop-loss Pi_S(d) d=1.0 |lhs - rhs|,0.02229621636842305,,,
+exp_2,control: aggregate stop-loss Pi_S(d) d=1.0 |gap - E[Delta g 1{min>0}]|,7.251144129583054e-16,0.0,1e-09,True
+exp_2,control: aggregate tail P(S>z) z=2.0 |lhs - rhs|,0.01673399999999997,,,
+exp_2,control: aggregate tail P(S>z) z=2.0 |gap - E[Delta g 1{min>0}]|,2.7755575615628914e-17,0.0,1e-09,True
+exp_2,control: aggregate stop-loss Pi_S(d) d=2.0 |lhs - rhs|,9.590551428956262e-05,,,
+exp_2,control: aggregate stop-loss Pi_S(d) d=2.0 |gap - E[Delta g 1{min>0}]|,1.4135285823779764e-16,0.0,1e-09,True
+exp_2,control: aggregate tail P(S>z) z=4.0 |lhs - rhs|,0.002345,,,
+exp_2,control: aggregate tail P(S>z) z=4.0 |gap - E[Delta g 1{min>0}]|,0.0,0.0,1e-09,True
+exp_2,control: aggregate stop-loss Pi_S(d) d=4.0 |lhs - rhs|,0.008871742393396123,,,
+exp_2,control: aggregate stop-loss Pi_S(d) d=4.0 |gap - E[Delta g 1{min>0}]|,4.85722573273506e-17,0.0,1e-09,True
+exp_2,control: aggregate tail P(S>z) z=6.0 |lhs - rhs|,0.0019419999999999993,,,
+exp_2,control: aggregate tail P(S>z) z=6.0 |gap - E[Delta g 1{min>0}]|,6.505213034913027e-19,0.0,1e-09,True
+exp_2,control: aggregate stop-loss Pi_S(d) d=6.0 |lhs - rhs|,0.003562353279387892,,,
+exp_2,control: aggregate stop-loss Pi_S(d) d=6.0 |gap - E[Delta g 1{min>0}]|,0.0,0.0,1e-09,True
+exp_2,control: aggregate tail P(S>z) z=8.0 |lhs - rhs|,0.0006849999999999998,,,
+exp_2,control: aggregate tail P(S>z) z=8.0 |gap - E[Delta g 1{min>0}]|,1.0842021724855044e-19,0.0,1e-09,True
+exp_2,control: aggregate stop-loss Pi_S(d) d=8.0 |lhs - rhs|,0.0009492105823128427,,,
+exp_2,control: aggregate stop-loss Pi_S(d) d=8.0 |gap - E[Delta g 1{min>0}]|,4.336808689942018e-19,0.0,1e-09,True
+exp_2,control: aggregate LST s=0.25 |lhs - rhs|,0.0009631247532172482,,,
+exp_2,control: aggregate LST s=0.25 |gap - E[Delta g 1{min>0}]|,6.829389484486192e-16,0.0,1e-09,True
+exp_2,control: aggregate LST s=0.5 |lhs - rhs|,0.004464797617805605,,,
+exp_2,control: aggregate LST s=0.5 |gap - E[Delta g 1{min>0}]|,2.949029909160572e-17,0.0,1e-09,True
+exp_2,control: aggregate LST s=1.0 |lhs - rhs|,0.015086422865355775,,,
+exp_2,control: aggregate LST s=1.0 |gap - E[Delta g 1{min>0}]|,2.255140518769849e-16,0.0,1e-09,True
+exp_2,control: aggregate LST s=2.0 |lhs - rhs|,0.035759879794524385,,,
+exp_2,control: aggregate LST s=2.0 |gap - E[Delta g 1{min>0}]|,2.983724378680108e-16,0.0,1e-09,True
+exp_2,control: aggregate LST s=5.0 |lhs - rhs|,0.06972110548249905,,,
+exp_2,control: aggregate LST s=5.0 |gap - E[Delta g 1{min>0}]|,3.469446951953614e-16,0.0,1e-09,True
+exp_2,control: LST single-point test is non-zero at every s,0.015086422865355775,,,True
+exp_2,control: P(min X > 0),0.120123,,,
+exp_2,control: (2.7) lhs at min s=1.0,-0.015086422865355775,-0.01508642286535553,1e-09,True
+exp_2,control: (2.7) lhs at min s=3.0,-0.050881952665613434,-0.05088195266561291,1e-09,True
+exp_2,control: (2.7) lhs at min s=10.0,-0.09040718112146653,-0.0904071811214663,1e-09,True
+exp_2,control: (2.7) lhs at min s=30.0,-0.10894037630155495,-0.10894037630155548,1e-09,True
+exp_2,control: (2.7) lhs at min s=100.0,-0.11661853384262999,-0.11661853384263005,1e-09,True
+exp_2,control: (2.7) approaches (-1)^n P(min X>0) monotonically as min s grows,0.0035044661573700037,,,True
+exp_2,control: (2.7) within 5% of (-1)^n P(min X>0) at min s=100.0,0.0035044661573700037,,,True
+exp_2,extension: total mass of nu,1.0,1.0,1e-09,True
+exp_2,extension: min cell of nu (consistent margins),-3.469446951953614e-18,0.0,1e-12,True
+exp_2,extension: mass of nu on cells with all coordinates positive,0.0,0.0,1e-12,True
+exp_2,"extension: min cell of nu, margin (1,2) mixed with independence weight 0.0",-3.469446951953614e-18,,,
+exp_2,"extension: total mass of nu, mixing weight 0.0",1.0,1.0,1e-09,True
+exp_2,"extension: min cell of nu, margin (1,2) mixed with independence weight 0.05",-0.0011608043618999975,,,
+exp_2,"extension: total mass of nu, mixing weight 0.05",1.0,1.0,1e-09,True
+exp_2,"extension: min cell of nu, margin (1,2) mixed with independence weight 0.25",-0.005804021809500001,,,
+exp_2,"extension: total mass of nu, mixing weight 0.25",1.0,1.0,1e-09,True
+exp_2,"extension: min cell of nu, margin (1,2) mixed with independence weight 1.0",-0.023216087238000005,,,
+exp_2,"extension: total mass of nu, mixing weight 1.0",0.9999999999999998,1.0,1e-09,True
+exp_2,extension: inconsistent margins give negative nu,-0.023216087238000005,,,True
+exp_2,extension: min cell of nu for the independent control's own pair margins,-0.004345999999999996,,,
+exp_2,extension: independent control's margins are not JE-compatible,-0.004345999999999996,,,True

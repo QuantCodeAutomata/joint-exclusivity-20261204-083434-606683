@@ -1,0 +1,118 @@
+experiment,metric,value,target,tolerance,passed
+exp_1,n3_tau1.5: tau,1.5,,,
+exp_1,n3_tau1.5: existence criterion tau <= n-1,-0.5,,,True
+exp_1,n3_tau1.5: Lebesgue measure of kappa=1,0.5,0.5,1e-12,True
+exp_1,n3_tau1.5: Lebesgue measure of kappa=2,0.5,0.5,1e-12,True
+exp_1,"n3_tau1.5: kappa supported on {floor, ceil}",,,,True
+exp_1,n3_tau1.5: arc length 1,0.499797,0.5,0.0021,True
+exp_1,n3_tau1.5: arc length 2,0.700119,0.7,0.0019330302779823362,True
+exp_1,n3_tau1.5: arc length 3,0.299881,0.3,0.001933030277982336,True
+exp_1,n3_tau1.5: min KS p-value (marginals),0.44940763318242494,,,True
+exp_1,n3_tau1.5: JE property P(min X > 0) = 0,0.0,,,True
+exp_1,n3_tau1.5: P(kappa*=1),0.500203,0.5,0.004,True
+exp_1,n3_tau1.5: P(kappa*=2),0.499797,0.5,0.004,True
+exp_1,n3_tau1.5: Var(kappa*),0.24999995879099995,0.25,0.004,True
+exp_1,n3_tau1.5: Var(|A|) independent,0.670489850231,,,
+exp_1,"n3_tau1.5: E f(kappa*) <= E f(|A|_independent), f=k^2",0.4199379999999997,,,True
+exp_1,"n3_tau1.5: E f(kappa*) <= E f(|A|_independent), f=exp(k)",1.1523921970332918,,,True
+exp_1,"n3_tau1.5: E f(kappa*) <= E f(|A|_independent), f=(k-2)+",0.104964,,,True
+exp_1,n3_tau1.5: Var(|A|) comonotone,1.4506156975000002,,,
+exp_1,"n3_tau1.5: E f(kappa*) <= E f(|A|_comonotone), f=k^2",1.2028749999999997,,,True
+exp_1,"n3_tau1.5: E f(kappa*) <= E f(|A|_comonotone), f=exp(k)",3.299296512960269,,,True
+exp_1,"n3_tau1.5: E f(kappa*) <= E f(|A|_comonotone), f=(k-2)+",0.300278,,,True
+exp_1,n4_tau1.6: tau,1.6,,,
+exp_1,n4_tau1.6: existence criterion tau <= n-1,-1.4,,,True
+exp_1,n4_tau1.6: Lebesgue measure of kappa=1,0.4,0.3999999999999999,1e-12,True
+exp_1,n4_tau1.6: Lebesgue measure of kappa=2,0.6,0.6000000000000001,1e-12,True
+exp_1,"n4_tau1.6: kappa supported on {floor, ceil}",,,,True
+exp_1,n4_tau1.6: arc length 1,0.400717,0.4,0.002059591794226542,True
+exp_1,n4_tau1.6: arc length 2,0.40018,0.4,0.002059591794226542,True
+exp_1,n4_tau1.6: arc length 3,0.399008,0.4,0.002059591794226542,True
+exp_1,n4_tau1.6: arc length 4,0.400923,0.4,0.002059591794226542,True
+exp_1,n4_tau1.6: min KS p-value (marginals),0.07383373412691707,,,True
+exp_1,n4_tau1.6: JE property P(min X > 0) = 0,0.0,,,True
+exp_1,n4_tau1.6: P(kappa*=1),0.399172,0.3999999999999999,0.004,True
+exp_1,n4_tau1.6: P(kappa*=2),0.600828,0.6000000000000001,0.004,True
+exp_1,n4_tau1.6: Var(kappa*),0.23983371441599993,0.24,0.004,True
+exp_1,n4_tau1.6: Var(|A|) independent,0.960715163456,,,
+exp_1,"n4_tau1.6: E f(kappa*) <= E f(|A|_independent), f=k^2",0.7146739999999996,,,True
+exp_1,"n4_tau1.6: E f(kappa*) <= E f(|A|_independent), f=exp(k)",2.5765912154654362,,,True
+exp_1,"n4_tau1.6: E f(kappa*) <= E f(|A|_independent), f=(k-2)+",0.204813,,,True
+exp_1,n4_tau1.6: Var(|A|) comonotone,3.837678036336001,,,
+exp_1,"n4_tau1.6: E f(kappa*) <= E f(|A|_comonotone), f=k^2",3.5859479999999997,,,True
+exp_1,"n4_tau1.6: E f(kappa*) <= E f(|A|_comonotone), f=exp(k)",16.875894758945766,,,True
+exp_1,"n4_tau1.6: E f(kappa*) <= E f(|A|_comonotone), f=(k-2)+",0.798554,,,True
+exp_1,n10_tau1.5: tau,1.4999999999999998,,,
+exp_1,n10_tau1.5: existence criterion tau <= n-1,-7.5,,,True
+exp_1,n10_tau1.5: Lebesgue measure of kappa=1,0.5,0.5000000000000002,1e-12,True
+exp_1,n10_tau1.5: Lebesgue measure of kappa=2,0.5,0.4999999999999998,1e-12,True
+exp_1,"n10_tau1.5: kappa supported on {floor, ceil}",,,,True
+exp_1,n10_tau1.5: arc length 1,0.15055,0.15,0.00152828568570857,True
+exp_1,n10_tau1.5: arc length 2,0.149775,0.15,0.00152828568570857,True
+exp_1,n10_tau1.5: arc length 3,0.150367,0.15,0.00152828568570857,True
+exp_1,n10_tau1.5: arc length 4,0.149468,0.15,0.00152828568570857,True
+exp_1,n10_tau1.5: arc length 5,0.150013,0.15,0.00152828568570857,True
+exp_1,n10_tau1.5: arc length 6,0.149922,0.15,0.00152828568570857,True
+exp_1,n10_tau1.5: arc length 7,0.15011,0.15,0.00152828568570857,True
+exp_1,n10_tau1.5: arc length 8,0.15037,0.15,0.00152828568570857,True
+exp_1,n10_tau1.5: arc length 9,0.14968,0.15,0.00152828568570857,True
+exp_1,n10_tau1.5: arc length 10,0.15017,0.15,0.00152828568570857,True
+exp_1,n10_tau1.5: min KS p-value (marginals),0.06321664648181335,,,True
+exp_1,n10_tau1.5: JE property P(min X > 0) = 0,0.0,,,True
+exp_1,n10_tau1.5: P(kappa*=1),0.499575,0.5000000000000002,0.004,True
+exp_1,n10_tau1.5: P(kappa*=2),0.500425,0.4999999999999998,0.004,True
+exp_1,n10_tau1.5: Var(kappa*),0.24999981937499982,0.25,0.004,True
+exp_1,n10_tau1.5: Var(|A|) independent,1.2752897509989993,,,
+exp_1,"n10_tau1.5: E f(kappa*) <= E f(|A|_independent), f=k^2",1.0225179999999998,,,True
+exp_1,"n10_tau1.5: E f(kappa*) <= E f(|A|_independent), f=exp(k)",4.820428009968874,,,True
+exp_1,"n10_tau1.5: E f(kappa*) <= E f(|A|_independent), f=(k-2)+",0.241331,,,True
+exp_1,n10_tau1.5: Var(|A|) comonotone,12.721913919900004,,,
+exp_1,"n10_tau1.5: E f(kappa*) <= E f(|A|_comonotone), f=k^2",12.458625,,,True
+exp_1,"n10_tau1.5: E f(kappa*) <= E f(|A|_comonotone), f=exp(k)",3290.9320033945323,,,True
+exp_1,"n10_tau1.5: E f(kappa*) <= E f(|A|_comonotone), f=(k-2)+",1.196792,,,True
+exp_1,boundary_n3_tau2: tau,2.0,,,
+exp_1,boundary_n3_tau2: existence criterion tau <= n-1,0.0,,,True
+exp_1,boundary_n3_tau2: Lebesgue measure of kappa=2,1.0,1.0,1e-12,True
+exp_1,"boundary_n3_tau2: kappa supported on {floor, ceil}",,,,True
+exp_1,boundary_n3_tau2: arc length 1,0.666116,0.6666666666666666,0.001985618083164127,True
+exp_1,boundary_n3_tau2: arc length 2,0.666961,0.6666666666666666,0.001985618083164127,True
+exp_1,boundary_n3_tau2: arc length 3,0.666923,0.6666666666666666,0.001985618083164127,True
+exp_1,boundary_n3_tau2: min KS p-value (marginals),0.060182801749985804,,,True
+exp_1,boundary_n3_tau2: JE property P(min X > 0) = 0,0.0,,,True
+exp_1,boundary_n3_tau2: P(kappa*=2),1.0,1.0,0.004,True
+exp_1,boundary_n3_tau2: Var(kappa*),0.0,0.0,0.004,True
+exp_1,boundary_n3_tau2: Var(|A|) independent,0.6679079480159998,,,
+exp_1,"boundary_n3_tau2: E f(kappa*) <= E f(|A|_independent), f=k^2",0.6669960000000001,,,True
+exp_1,"boundary_n3_tau2: E f(kappa*) <= E f(|A|_independent), f=exp(k)",2.4891176637234045,,,True
+exp_1,"boundary_n3_tau2: E f(kappa*) <= E f(|A|_independent), f=(k-2)+",0.296562,,,True
+exp_1,boundary_n3_tau2: Var(|A|) comonotone,2.0013681231,,,
+exp_1,"boundary_n3_tau2: E f(kappa*) <= E f(|A|_comonotone), f=k^2",1.9958900000000002,,,True
+exp_1,"boundary_n3_tau2: E f(kappa*) <= E f(|A|_comonotone), f=exp(k)",6.325919454666233,,,True
+exp_1,"boundary_n3_tau2: E f(kappa*) <= E f(|A|_comonotone), f=(k-2)+",0.66621,,,True
+exp_1,boundary_n3_tau2: |A| = n-1 almost surely,,,,True
+exp_1,boundary_n3_tau2: exactly one component vanishes,,,,True
+exp_1,boundary_n3_tau2: P(A = N minus {1}),0.333884,0.33333333333333337,0.004,True
+exp_1,boundary_n3_tau2: P(A = N minus {2}),0.333039,0.33333333333333337,0.004,True
+exp_1,boundary_n3_tau2: P(A = N minus {3}),0.333077,0.33333333333333337,0.004,True
+exp_1,inadmissible_n3_tau2.7: tau,2.7,,,
+exp_1,inadmissible_n3_tau2.7: existence criterion tau <= n-1,0.7000000000000002,,,True
+exp_1,inadmissible_n3_tau2.7: Lebesgue measure of kappa=2,0.30000000000000004,0.2999999999999998,1e-12,True
+exp_1,inadmissible_n3_tau2.7: Lebesgue measure of kappa=3,0.7,0.7000000000000002,1e-12,True
+exp_1,"inadmissible_n3_tau2.7: kappa supported on {floor, ceil}",,,,True
+exp_1,inadmissible_n3_tau2.7: arc length 1,0.899589,0.9,0.0013,True
+exp_1,inadmissible_n3_tau2.7: arc length 2,0.899524,0.9,0.0013,True
+exp_1,inadmissible_n3_tau2.7: arc length 3,0.900144,0.9,0.0013,True
+exp_1,"inadmissible_n3_tau2.7: JE fails, P(min X > 0) > 0",0.699257,,,True
+exp_1,inadmissible_n3_tau2.7: P(min X > 0) vs tau-(n-1),0.699257,0.7000000000000002,0.004,True
+exp_1,n=3: max common q for JE,0.6666666666666666,0.6666666666666666,1e-12,True
+exp_1,n=3: q=(n-1)/n admissible for JE,,,,True
+exp_1,n=3: q=(n-1)/n+0.01 inadmissible for JE,,,,True
+exp_1,n=3: max common q for ME,0.3333333333333333,,,
+exp_1,n=4: max common q for JE,0.75,0.75,1e-12,True
+exp_1,n=4: q=(n-1)/n admissible for JE,,,,True
+exp_1,n=4: q=(n-1)/n+0.01 inadmissible for JE,,,,True
+exp_1,n=4: max common q for ME,0.25,,,
+exp_1,n=10: max common q for JE,0.9,0.9,1e-12,True
+exp_1,n=10: q=(n-1)/n admissible for JE,,,,True
+exp_1,n=10: q=(n-1)/n+0.01 inadmissible for JE,,,,True
+exp_1,n=10: max common q for ME,0.1,,,
