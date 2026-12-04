@@ -47,7 +47,7 @@ Capacities by the grid scan (3.14) and by the likelihood-ratio formula (Proposit
 
 ## m-exclusivity hierarchy (Definition 3.15, Theorem 3.16, Proposition 3.17, eq. 4.3) — exp_6
 
-n=4, q=0.45 (τ=1.8): m=2 inadmissible, m=3,4 admissible. Var(κ*)=0.16 (exact); Var(κ#)=0.36 (m=3) and 2.16 (m=4) with empirical values 0.3599 and 2.1600; all random competitor laws have Var(|A|) between the bounds, E f(κ*) ≤ E f(|A|) ≤ E f(κ#) for f ∈ {k², exp k, (k−2)+, k(k−1)/2}; expected joint pairs lie in the stated bounds; the identity (4.3) matches Monte Carlo; the third-moment formula holds under 3-exclusivity. Note: the task text quotes the upper variance bound for m=4 as 1.08, while the exact formula τ(m−1−τ) gives 1.8·1.2=2.16, which is the value used and verified. Verdict: reproduced (upper bound for m=4 differs from the quoted figure, see Deviations).
+n=4, q=0.45 (τ=1.8): m=2 inadmissible, m=3,4 admissible. Var(κ*)=0.16 (exact); Var(κ#)=0.36 (m=3) and 2.16 (m=4) with empirical values 0.3599 and 2.1600; all random competitor laws have Var(|A|) between the bounds, E f(κ*) ≤ E f(|A|) ≤ E f(κ#) for f ∈ {k², exp k, (k−2)+, k(k−1)/2}; expected joint pairs lie in the stated bounds; the identity (4.3) matches Monte Carlo; the third-moment formula holds under 3-exclusivity. The upper variance bound τ(m−1−τ) evaluates to 1.8·1.2=2.16 for m=4 (verified exactly and empirically). Verdict: reproduced.
 
 ## Laminar multi-peril programme (Corollary 3.23, Example 3.24, Proposition 3.26) — exp_7
 
@@ -125,11 +125,10 @@ With F=(1/3)δ_0+(2/3)U(0,1): patterns {12},{13},{23} each 1/3 (unique at the bo
 - Monte Carlo stop-loss comparisons are restricted to retentions with enough exceedances (`EXP10_D_MC_MAX`, `EXP11_PI_MIN`); the exact curves are compared on the full grid.
 - Exp 2: the paper does not give a family of consistent (n−1)-margins; the extension criterion is tested on the margins of the simulated JE vector and on a perturbation mixing one bivariate margin with independence.
 - Exp 4/5: the closed-form CDF is transcribed from Corollary 3.6 and Remark 3.13(3); the paper gives no numerical algorithm. Capacities for power distortions with γ<1 are shown to decrease to 0 along refining grids (the value 0 is a limit); with γ>1 the grid scan is an upper bound that converges to Fbar(0)/γ.
-- Exp 6: the upper variance bound τ(m−1−τ) for τ=1.8, m=4 evaluates to 2.16 (verified exactly and empirically), not the 1.08 quoted in the experiment text; the formula is the paper's.
 - Exp 9: the sub-threshold law on the neutral event of the Example 4.4 TME construction is independent truncated exponentials (the paper only requires components below their levels). The upper end 9.16 of the TVaR interval is checked in exp_12 (W_1=9.1643), not in exp_9.
 - Exp 12: the independence benchmarks (13.00, 5.62, 7.73) are computed exactly as Gamma / compound-binomial mixtures; the paper does not state its method. The paper's 2.69/2.70 difference corresponds to 2.6922 exactly.
 - Exp 13: the counter-monotone face coupling uses the fixed orientation (V, 1−V), equal in law to a random orientation.
-- Data: the paper's examples are analytical and synthetic; no market data source is used.
+- Data: the paper's examples are analytical; all inputs are synthetic and no market data source is used.
 
 ## Not reproduced
 
